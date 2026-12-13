@@ -1,0 +1,23 @@
+kind,relative_path,archived,rerun,rel_diff
+row only in archive,PROJECT_DATA_ARCHIVE_STRUCTURE_AND_CONTENTS.txt,,,
+value differs: size_bytes,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Charged frameworks.csv,62426.0,59154.0,0.052414058244962036
+value differs: size_bytes,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Framework details.csv,731309.0,785441.0,0.07402069439867416
+value differs: size_bytes,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Frameworks with hydrogen added.csv,96570.0,101722.0,0.053349901625763696
+value differs: size_bytes,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Suspect chemistry frameworks.csv,22174.0,26166.0,0.1800306665464057
+value differs: size_mb,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Charged frameworks.csv,0.0595340728759765,0.0564136505126953,0.05241405824496127
+value differs: size_mb,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Framework details.csv,0.6974306106567383,0.7490549087524414,0.07402069439867416
+value differs: size_mb,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Frameworks with hydrogen added.csv,0.0920963287353515,0.0970096588134765,0.05334990162576374
+value differs: size_mb,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Suspect chemistry frameworks.csv,0.0211467742919921,0.0249538421630859,0.18003066654640873
+value differs: read_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Charged frameworks.csv,2309.0,2191.0,0.051104374187960155
+value differs: read_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Framework details.csv,15450.0,16666.0,0.07870550161812298
+value differs: read_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Frameworks with hydrogen added.csv,4411.0,4673.0,0.05939696214010429
+value differs: read_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Suspect chemistry frameworks.csv,1010.0,1205.0,0.19306930693069307
+value differs: true_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Charged frameworks.csv,2309.0,2191.0,0.051104374187960155
+value differs: true_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Framework details.csv,15450.0,16666.0,0.07870550161812298
+value differs: true_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Frameworks with hydrogen added.csv,4411.0,4673.0,0.05939696214010429
+value differs: true_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Suspect chemistry frameworks.csv,1010.0,1205.0,0.19306930693069307
+value differs: n_profiled_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Charged frameworks.csv,2309.0,2191.0,0.051104374187960155
+value differs: n_profiled_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Framework details.csv,15450.0,16666.0,0.07870550161812298
+value differs: n_profiled_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Frameworks with hydrogen added.csv,4411.0,4673.0,0.05939696214010429
+value differs: n_profiled_rows,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Suspect chemistry frameworks.csv,1010.0,1205.0,0.19306930693069307
+value differs: missing_fraction_overall,data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Framework details.csv,0.4181553398058252,0.4207143285731429,0.006119708452141223

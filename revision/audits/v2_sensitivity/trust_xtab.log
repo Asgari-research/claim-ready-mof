@@ -1,0 +1,6 @@
+rows: baseline 277,276, corrected 277,276
+           resource                          field value  baseline  corrected  resource_rows  change
+CSD-derived context likely_ionic_context_from_file  True     25285          0          25285  -25285
+      CoRE MOF 2024 likely_ionic_context_from_file False     28023      28032          28132       9
+      CoRE MOF 2024 likely_ionic_context_from_file  True       109        100          28132      -9
+CSD-derived context likely_ionic_context_from_file False         0      25285          25285   25285

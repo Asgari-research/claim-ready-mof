@@ -1,0 +1,36 @@
+Building publication assets in ~/crmof_runs/rerun_20261201_omp4/publication_assets
+ok
+IDENTICAL                      Figure_1_framework
+IDENTICAL                      Figure_2a_resource_summary
+IDENTICAL                      Figure_2b_modality_presence
+IDENTICAL                      Figure_2c_missingness_composition
+IDENTICAL                      Figure_2d_readiness_scores
+IDENTICAL                      Figure_3a_domain_evidence_observability
+IDENTICAL                      Figure_3b_validation_observability_regimes
+IDENTICAL                      Figure_3c_charge_status
+IDENTICAL                      Figure_3d_representative_rule_cards
+IDENTICAL                      Figure_4a_claim_readiness_map
+IDENTICAL                      Figure_4b_claim_risk_matrix
+DIFFERENT                      Figure_4c_score_weight_sensitivity
+IDENTICAL                      Figure_5ab_selected_endpoint_cases
+IDENTICAL                      Figure_5c_descriptor_family_comparison
+IDENTICAL                      Figure_5d_ranking_percentile
+IDENTICAL                      Figure_6a_decision_rules
+IDENTICAL                      Figure_6b_reporting_checklist
+IDENTICAL                      Figure_6c_use_case_recommendations
+IDENTICAL                      SI_headline_endpoint_repeated_summary (derived from S6)
+IDENTICAL                      publication_figure_style_sheet
+DIFFERENT                      Figure_4c_score_sensitivity
+IDENTICAL                      SI_Table_S15_representative_rule_cards
+CLOSE                          SI_Table_S1_complete_file_level_profile
+IDENTICAL                      SI_Table_S2_complete_column_level_profile
+IDENTICAL                      SI_Table_S3_join_accounting
+CLOSE                          SI_Table_S6_complete_model_results
+IDENTICAL                      SI_Table_S8_trust_flags_by_metal
+
+Wrote ~/crmof_runs/rerun_20261201_omp4/reproducibility/REPRODUCIBILITY_REPORT.md
+status
+IDENTICAL    23
+BLOCKED       3
+DIFFERENT     2
+CLOSE         2

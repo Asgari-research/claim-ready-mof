@@ -1,0 +1,5 @@
+kind,archived,rerun,rel_diff,resource
+value differs: total_profiled_or_counted_rows,39982.0,41537.0,0.03889250162573158,CSD-derived context
+value differs: mean_missing_fraction,0.0784839903644648,0.0789104884923511,0.005434205446304826,CSD-derived context
+value differs: row_level_trust_observed_fraction,0.6326152768395507,0.6382092283980348,0.0088425805750862,CSD-derived context
+value differs: ml_readiness_score,0.6047442076639165,0.6051975147399877,0.0007495848167316344,CSD-derived context

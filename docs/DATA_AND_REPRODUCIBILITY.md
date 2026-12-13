@@ -17,7 +17,7 @@ Five inventory/profile tables originally contained absolute historical filesyste
 
 ## Raw third-party resources
 
-Raw third-party MOF databases and CIF archives used in the historical analysis are not redistributed here. Users who wish to reconstruct the full upstream run must obtain the relevant resources from their original providers and respect those providers’ terms.
+Raw third-party MOF databases and CIF archives used in the historical analysis are not redistributed here. Users who wish to reconstruct the full upstream run must obtain the relevant resources from their original providers and respect those providers’ terms. `tools/fetch_historical_inputs.py` downloads the public resources and places them at their historical paths; `docs/DATA_MANIFEST.md` lists each source, version, licence, checksum and the files that are still unresolved.
 
 ## Environment boundary
 

@@ -1,0 +1,44 @@
+kind,archived,rerun,rel_diff,source_table,target_column,model,split_type,feature_source,descriptor_family,repeat
+value differs: top_5pct_recovery,0.3416666666666667,0.3383333333333333,0.009756097560975672,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,3
+value differs: top_5pct_recovery,0.3416666666666667,0.34,0.004878048780487755,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,9
+value differs: top_5pct_recovery,0.2333333333333333,0.235,0.0071428571428571895,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,7
+value differs: top_5pct_recovery,0.5252918287937743,0.5214007782101168,0.007407407407407381,ARC-MOF::post_comb_vsa_co2.csv__other_descriptor__clean_data.csv,S(g1),hgb,descriptor_grouped,descriptor_joined,other_descriptor,3
+value differs: top_10pct_recovery,0.4616666666666666,0.4608333333333333,0.0018050541516244703,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,9
+value differs: top_10pct_recovery,0.2675,0.265,0.009345794392523372,ARC-MOF::ARC-MOF adsorption task table::methane_purification_ch4.csv,v/v,hgb,random,table_local_non_descriptor,,8
+value differs: top_10pct_recovery,0.4308333333333333,0.43,0.0019342359767890844,ARC-MOF::ARC-MOF adsorption task table::methane_purification_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,6
+value differs: top_10pct_recovery,0.43,0.4308333333333333,0.0019379844961239466,ARC-MOF::ARC-MOF adsorption task table::methane_purification_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,8
+value differs: top_10pct_recovery,0.3341666666666666,0.3391666666666666,0.014962593516209492,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,1
+value differs: top_10pct_recovery,0.3416666666666667,0.3383333333333333,0.009756097560975672,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,2
+value differs: top_10pct_recovery,0.3466666666666667,0.3508333333333333,0.012019230769230565,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,5
+value differs: top_10pct_recovery,0.3658333333333333,0.3616666666666667,0.011389521640090926,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,6
+value differs: top_10pct_recovery,0.3408333333333333,0.3441666666666667,0.009779951100244563,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,7
+value differs: top_10pct_recovery,0.39,0.3866666666666666,0.008547008547008744,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,1
+value differs: top_10pct_recovery,0.36,0.3616666666666667,0.004629629629629737,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,5
+value differs: top_10pct_recovery,0.375,0.3783333333333333,0.008888888888888799,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,7
+value differs: top_10pct_recovery,0.3633333333333333,0.3658333333333333,0.006880733944954136,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,9
+value differs: top_10pct_recovery,0.5108333333333334,0.51,0.0016313213703099886,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_h2.csv,S(g1),hgb,random,table_local_non_descriptor,,0
+value differs: ndcg_10pct,0.3190892559335492,0.3191040795242469,4.645593802380217e-05,ARC-MOF::ARC-MOF adsorption task table::landfill_ch4.csv,S(g1),hgb,random,table_local_non_descriptor,,8
+value differs: ndcg_10pct,0.1210842605014947,0.1210858822507442,1.3393559516094847e-05,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,0
+value differs: ndcg_10pct,0.1767811698852571,0.1767830825531667,1.0819409730250151e-05,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,2
+value differs: ndcg_10pct,0.1408176402756465,0.1357539681492919,0.03595907527240635,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,3
+value differs: ndcg_10pct,0.044918306645105,0.0446947597704427,0.004976743144582903,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,8
+value differs: ndcg_10pct,0.0550666919761124,0.05312965820792,0.03517614185055236,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,9
+value differs: ndcg_10pct,0.4093156428827686,0.4101386623228528,0.002010720710031332,ARC-MOF::ARC-MOF adsorption task table::landfill_co2.csv,molc/uc,hgb,random,table_local_non_descriptor,,8
+value differs: ndcg_10pct,0.7350337985107451,0.7346668460210012,0.0004992321312127789,ARC-MOF::ARC-MOF adsorption task table::methane_purification_ch4.csv,v/v,hgb,random,table_local_non_descriptor,,8
+value differs: ndcg_10pct,0.1785464063686058,0.1785845959962267,0.00021389188613548423,ARC-MOF::ARC-MOF adsorption task table::methane_purification_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,2
+value differs: ndcg_10pct,0.163217474827947,0.1632099459368516,4.612797191804993e-05,ARC-MOF::ARC-MOF adsorption task table::methane_purification_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,6
+value differs: ndcg_10pct,0.1462823276814715,0.1462620321635384,0.00013874210408594182,ARC-MOF::ARC-MOF adsorption task table::methane_purification_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,8
+value differs: ndcg_10pct,0.3240429996691301,0.3249726943588708,0.0028690472890634,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,1
+value differs: ndcg_10pct,0.0088631882347568,0.0088348542978238,0.003196810919787215,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,2
+value differs: ndcg_10pct,0.0408910102394619,0.0414388600706807,0.013397806217320974,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,5
+value differs: ndcg_10pct,0.0072883649845118,0.0089131156609304,0.22292389031988522,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,6
+value differs: ndcg_10pct,0.0313363343237083,0.0314922182845367,0.004974543583116787,ARC-MOF::ARC-MOF adsorption task table::post_comb_vsa_n2.csv,S(g1),hgb,random,table_local_non_descriptor,,7
+value differs: ndcg_10pct,0.5388949861319242,0.5369623225305125,0.0035863454868712195,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,1
+value differs: ndcg_10pct,0.5220697430597645,0.5220166225207322,0.00010174989019848222,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,2
+value differs: ndcg_10pct,0.4659475616515926,0.4658844877677324,0.0001353669147589502,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,5
+value differs: ndcg_10pct,0.4912469548948482,0.4922950095472149,0.0021334578096082408,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,7
+value differs: ndcg_10pct,0.514484109134042,0.5166489029237971,0.004207698063597693,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,S(g1),hgb,random,table_local_non_descriptor,,9
+value differs: ndcg_10pct,0.8311709025161432,0.8312320954372857,7.362254977554969e-05,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,v/v,hgb,random,table_local_non_descriptor,,0
+value differs: ndcg_10pct,0.8272178993308129,0.827219039400116,1.3781970917168702e-06,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_co2.csv,v/v,hgb,random,table_local_non_descriptor,,6
+value differs: ndcg_10pct,0.2534339766221978,0.2533988493525348,0.00013860521044243272,ARC-MOF::ARC-MOF adsorption task table::pre_comb_4040_h2.csv,S(g1),hgb,random,table_local_non_descriptor,,0
+value differs: ndcg_10pct,0.5905210885623047,0.5896291112333062,0.00151049191345581,ARC-MOF::post_comb_vsa_co2.csv__other_descriptor__clean_data.csv,S(g1),hgb,descriptor_grouped,descriptor_joined,other_descriptor,3

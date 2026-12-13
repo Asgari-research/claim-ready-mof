@@ -1,0 +1,194 @@
+{
+  "created": "2026-12-01T18:19:53",
+  "completed_steps": {
+    "profile_inputs": {
+      "status": "ok",
+      "seconds": 2656.9032855033875,
+      "finished": "2026-12-01T19:26:14",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/profiles/file_level_profile.csv",
+        "~/crmof_runs/v2_corrected_20261201/profiles/column_level_profile.csv",
+        "~/crmof_runs/v2_corrected_20261201/profiles/target_column_context_catalog.csv"
+      ]
+    },
+    "normalize_targets": {
+      "status": "ok",
+      "seconds": 802.6584956645966,
+      "finished": "2026-12-01T19:39:37",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/processed/normalized_target_catalog.csv",
+        "~/crmof_runs/v2_corrected_20261201/processed/canonical_mof_index.csv",
+        "~/crmof_runs/v2_corrected_20261201/processed/normalized_target_context_catalog.csv"
+      ]
+    },
+    "identifier_join_audit": {
+      "status": "ok",
+      "seconds": 752.5292105674744,
+      "finished": "2026-12-01T19:52:09",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/processed/identifier_candidate_summary.csv",
+        "~/crmof_runs/v2_corrected_20261201/processed/join_accounting.csv"
+      ]
+    },
+    "chemistry_trust": {
+      "status": "ok",
+      "seconds": 648.9995312690735,
+      "finished": "2026-12-01T20:02:58",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/processed/trust_flags.csv",
+        "~/crmof_runs/v2_corrected_20261201/processed/representative_rule_cards.csv",
+        "~/crmof_runs/v2_corrected_20261201/processed/trust_regime_summary.csv"
+      ]
+    },
+    "resource_scores": {
+      "status": "ok",
+      "seconds": 6.9320948123931885,
+      "finished": "2026-12-01T20:03:05",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/processed/resource_scores.csv",
+        "~/crmof_runs/v2_corrected_20261201/processed/benchmark_risk_matrix.csv"
+      ]
+    },
+    "descriptor_joined_ml": {
+      "status": "ok",
+      "seconds": 0.05150127410888672,
+      "finished": "2026-12-01T20:03:05",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/processed/descriptor_target_join_diagnostics.csv",
+        "~/crmof_runs/v2_corrected_20261201/processed/descriptor_joined_ml_metrics_summary.csv"
+      ]
+    },
+    "ml_stress_test": {
+      "status": "ok",
+      "seconds": 0.04491734504699707,
+      "finished": "2026-12-01T20:03:05",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/processed/ml_metrics_summary.csv",
+        "~/crmof_runs/v2_corrected_20261201/processed/ranking_stability.csv"
+      ]
+    },
+    "make_tables": {
+      "status": "ok",
+      "seconds": 182.59748792648315,
+      "finished": "2026-12-01T20:06:08",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/tables/main/Main_Table_1_resource_atlas.csv",
+        "~/crmof_runs/v2_corrected_20261201/source_data/final_source_data_map.csv",
+        "~/crmof_runs/v2_corrected_20261201/source_data/publication_figure_style_sheet.csv"
+      ]
+    },
+    "make_figures": {
+      "status": "ok",
+      "seconds": 89.01398730278015,
+      "finished": "2026-12-01T20:07:37",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/figures/main/Figure_1_claim_readiness_framework.pdf",
+        "~/crmof_runs/v2_corrected_20261201/figures/main/Figure_5_ml_stress_test.pdf",
+        "~/crmof_runs/v2_corrected_20261201/figures/main/Figure_6_decision_framework.pdf"
+      ]
+    },
+    "write_reports": {
+      "status": "ok",
+      "seconds": 9.665281772613525,
+      "finished": "2026-12-01T20:07:47",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/reports/analysis_report.md",
+        "~/crmof_runs/v2_corrected_20261201/reports/final_publication_wrapup_report.md",
+        "~/crmof_runs/v2_corrected_20261201/logs/run_environment.json"
+      ]
+    },
+    "journal_submission": {
+      "status": "ok",
+      "seconds": 6.604753255844116,
+      "finished": "2026-12-01T20:07:53",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/journal_submission/README_JOURNAL_SUBMISSION.md",
+        "~/crmof_runs/v2_corrected_20261201/journal_submission/journal_submission_compact_report.zip"
+      ]
+    },
+    "github_audit": {
+      "status": "ok",
+      "seconds": 17.335798025131226,
+      "finished": "2026-12-01T20:08:11",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": [
+        "~/crmof_runs/v2_corrected_20261201/github_audit/README_GITHUB_DATA_MANUAL.md",
+        "~/crmof_runs/v2_corrected_20261201/github_audit/github_preparation_compact_report.zip"
+      ]
+    },
+    "zip_package": {
+      "status": "ok",
+      "seconds": 0.16428256034851074,
+      "finished": "2026-12-01T20:08:11",
+      "signature": "8b04f9bc1fc535d0",
+      "outputs": []
+    }
+  },
+  "config": {
+    "data_root": "~/crmof_data",
+    "out_dir": "~/crmof_runs/v2_corrected_20261201",
+    "inventory_report": null,
+    "save_mode": "balanced",
+    "ram_mode": "light",
+    "comprehensive_level": "thorough",
+    "n_jobs": 1,
+    "random_seed": 42,
+    "force": true,
+    "resume": true,
+    "profile_only": false,
+    "skip_ml": true,
+    "target_column": null,
+    "id_column": null,
+    "max_files": null,
+    "file_pattern": null,
+    "skip_row_count": false,
+    "no_zip": true,
+    "save": {
+      "csv": true,
+      "pkl": true,
+      "parquet": true,
+      "xlsx": true,
+      "pdf": true,
+      "png": true,
+      "svg": true,
+      "models": false,
+      "zip": true
+    },
+    "ram": {
+      "profile_nrows": 50000,
+      "max_loaded_rows": 120000,
+      "max_model_rows": 60000,
+      "max_features": 500,
+      "full_mb": 150,
+      "count_large": true
+    },
+    "level": {
+      "repeats": 10,
+      "models": [
+        "dummy",
+        "ridge",
+        "hgb",
+        "randomforest",
+        "extratrees"
+      ],
+      "splits": [
+        "random",
+        "grouped"
+      ],
+      "sensitivity": 300,
+      "targets": 5,
+      "cards": 40
+    }
+  }
+}

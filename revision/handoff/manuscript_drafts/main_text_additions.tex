@@ -1,0 +1,20 @@
+% Proposed additions to the main text of manuscript V7 (Uzair, 8 December 2026).
+% Section names and numbers in square brackets are placeholders for the V7 structure.
+
+% ---------------------------------------------------------------------------
+% Methods: new subsection
+\subsection{Reproduction of the analysis and path-independent file classification}
+\label{sec:methods-reproduction}
+
+To test whether the published results can be regenerated, we rebuilt the 509 input files of the original analysis from their public sources and reran the unchanged analysis code on a different operating system (Linux; the original run used Windows) with the same versions of the numerical packages (NumPy, pandas, scikit-learn and SciPy), the same random seed and the same settings. A data manifest records the source, size and SHA-256 checksum of every input; 508 of the 509 files were recovered byte for byte, including the four Cambridge Structural Database (CSD) MOF Collection 6.01 sheets, and only a private inventory of the original data archive could not be recovered. Every figure-source table was then compared with the archived version, row by row on key columns where the table has a unique key and through column summaries otherwise (Supplementary Section~\ref{sec:SI-repro}).
+
+The original code assigned each input file a role and an ionic context by searching its absolute path for short substrings. This makes the labels depend on the folder in which the data are installed and on unrelated words that contain the searched strings, such as ``adsorption'' and ``collection'', which contain ``ion''. For the revision we evaluate these rules on the path inside the data folder only, and we replace the ionic-context test by a match on whole path tokens that no longer treats the CoRE MOF ``NCR'' diagnostic files as ionic. The original code is kept unchanged in the repository, and the corrected rules are applied by a separate runner whose effect on every label and table is reported in Supplementary Section~\ref{sec:SI-chem}.
+
+% ---------------------------------------------------------------------------
+% Data and code availability (replace or extend the existing statement)
+\paragraph{Data and code availability.}
+The analysis code, the frozen version used for the published figures, the corrected classification rules, the tests and the scripts that rebuild the inputs and compare reruns with the archived results are available at [repository URL and archive DOI]. The figure-source tables for every figure are included. Input data are obtained from their original sources with the documented fetch script; the CSD MOF Collection sheets are subject to the CSD licence (CC BY-NC-SA 4.0) and are not redistributed. The data manifest lists the source, size and checksum of each input file.
+
+% ---------------------------------------------------------------------------
+% Limitations (add to the existing discussion of limitations)
+Two points of the reproduction remain open. First, three supplementary inventory tables, one row of Supplementary Table~S1 and five values of the score-sensitivity analysis in Figure~[4c] depend on a private inventory of the original data archive that could not be recovered. Second, 43 of the 60,000 values in Supplementary Table~S6, all ranking metrics of the gradient-boosting model, differ from the archived run by one or two structures in about 600. Every Linux rerun gives the same values, and changing the number of threads leaves them unchanged; we attribute them to the order in which tied predictions are ranked, which is not fixed across platforms, and report this as a hypothesis until the tie-sensitivity check in Supplementary Section~\ref{sec:SI-repro} confirms it. All other tables reproduce exactly.

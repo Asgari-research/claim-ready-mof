@@ -1,0 +1,97 @@
+comparison,field,resource,files_total,files_changed,rows_total,rows_changed,files_changed_pct,rows_changed_pct
+install_folder_effect,resource,ARC-MOF,22,0,10550918,0,0.0,0.0
+install_folder_effect,resource,CSD-derived context,6,0,39982,0,0.0,0.0
+install_folder_effect,resource,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+install_folder_effect,resource,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+install_folder_effect,resource,MOSAEC-DB,21,0,937319,0,0.0,0.0
+install_folder_effect,resource,Other/unknown,56,0,19333,0,0.0,0.0
+install_folder_effect,resource,QMOF,7,0,117640,0,0.0,0.0
+install_folder_effect,resource,All,509,0,11789082,0,0.0,0.0
+install_folder_effect,resource_subtype,ARC-MOF,22,0,10550918,0,0.0,0.0
+install_folder_effect,resource_subtype,CSD-derived context,6,0,39982,0,0.0,0.0
+install_folder_effect,resource_subtype,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+install_folder_effect,resource_subtype,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+install_folder_effect,resource_subtype,MOSAEC-DB,21,0,937319,0,0.0,0.0
+install_folder_effect,resource_subtype,Other/unknown,56,0,19333,0,0.0,0.0
+install_folder_effect,resource_subtype,QMOF,7,0,117640,0,0.0,0.0
+install_folder_effect,resource_subtype,All,509,0,11789082,0,0.0,0.0
+install_folder_effect,role,ARC-MOF,22,3,10550918,433743,13.64,4.11
+install_folder_effect,role,CSD-derived context,6,0,39982,0,0.0,0.0
+install_folder_effect,role,CoRE MOF 2024,395,21,123877,18681,5.32,15.08
+install_folder_effect,role,CoRE MOF 2025 metadata,2,1,13,10,50.0,76.92
+install_folder_effect,role,MOSAEC-DB,21,12,937319,289469,57.14,30.88
+install_folder_effect,role,Other/unknown,56,52,19333,16804,92.86,86.92
+install_folder_effect,role,QMOF,7,4,117640,69006,57.14,58.66
+install_folder_effect,role,All,509,93,11789082,827713,18.27,7.02
+install_folder_effect,ionic_context,ARC-MOF,22,13,10550918,5518190,59.09,52.3
+install_folder_effect,ionic_context,CSD-derived context,6,0,39982,0,0.0,0.0
+install_folder_effect,ionic_context,CoRE MOF 2024,395,244,123877,69613,61.77,56.2
+install_folder_effect,ionic_context,CoRE MOF 2025 metadata,2,1,13,10,50.0,76.92
+install_folder_effect,ionic_context,MOSAEC-DB,21,14,937319,916319,66.67,97.76
+install_folder_effect,ionic_context,Other/unknown,56,56,19333,19333,100.0,100.0
+install_folder_effect,ionic_context,QMOF,7,7,117640,117640,100.0,100.0
+install_folder_effect,ionic_context,All,509,335,11789082,6641105,65.82,56.33
+root_relative_vs_neutral,resource,ARC-MOF,22,0,10550918,0,0.0,0.0
+root_relative_vs_neutral,resource,CSD-derived context,6,0,39982,0,0.0,0.0
+root_relative_vs_neutral,resource,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+root_relative_vs_neutral,resource,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+root_relative_vs_neutral,resource,MOSAEC-DB,21,0,937319,0,0.0,0.0
+root_relative_vs_neutral,resource,Other/unknown,56,0,19333,0,0.0,0.0
+root_relative_vs_neutral,resource,QMOF,7,0,117640,0,0.0,0.0
+root_relative_vs_neutral,resource,All,509,0,11789082,0,0.0,0.0
+root_relative_vs_neutral,resource_subtype,ARC-MOF,22,0,10550918,0,0.0,0.0
+root_relative_vs_neutral,resource_subtype,CSD-derived context,6,0,39982,0,0.0,0.0
+root_relative_vs_neutral,resource_subtype,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+root_relative_vs_neutral,resource_subtype,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+root_relative_vs_neutral,resource_subtype,MOSAEC-DB,21,0,937319,0,0.0,0.0
+root_relative_vs_neutral,resource_subtype,Other/unknown,56,0,19333,0,0.0,0.0
+root_relative_vs_neutral,resource_subtype,QMOF,7,0,117640,0,0.0,0.0
+root_relative_vs_neutral,resource_subtype,All,509,0,11789082,0,0.0,0.0
+root_relative_vs_neutral,role,ARC-MOF,22,0,10550918,0,0.0,0.0
+root_relative_vs_neutral,role,CSD-derived context,6,0,39982,0,0.0,0.0
+root_relative_vs_neutral,role,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+root_relative_vs_neutral,role,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+root_relative_vs_neutral,role,MOSAEC-DB,21,0,937319,0,0.0,0.0
+root_relative_vs_neutral,role,Other/unknown,56,0,19333,0,0.0,0.0
+root_relative_vs_neutral,role,QMOF,7,0,117640,0,0.0,0.0
+root_relative_vs_neutral,role,All,509,0,11789082,0,0.0,0.0
+root_relative_vs_neutral,ionic_context,ARC-MOF,22,0,10550918,0,0.0,0.0
+root_relative_vs_neutral,ionic_context,CSD-derived context,6,0,39982,0,0.0,0.0
+root_relative_vs_neutral,ionic_context,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+root_relative_vs_neutral,ionic_context,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+root_relative_vs_neutral,ionic_context,MOSAEC-DB,21,0,937319,0,0.0,0.0
+root_relative_vs_neutral,ionic_context,Other/unknown,56,0,19333,0,0.0,0.0
+root_relative_vs_neutral,ionic_context,QMOF,7,0,117640,0,0.0,0.0
+root_relative_vs_neutral,ionic_context,All,509,0,11789082,0,0.0,0.0
+corrected_vs_root_relative,resource,ARC-MOF,22,0,10550918,0,0.0,0.0
+corrected_vs_root_relative,resource,CSD-derived context,6,0,39982,0,0.0,0.0
+corrected_vs_root_relative,resource,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+corrected_vs_root_relative,resource,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+corrected_vs_root_relative,resource,MOSAEC-DB,21,0,937319,0,0.0,0.0
+corrected_vs_root_relative,resource,Other/unknown,56,0,19333,0,0.0,0.0
+corrected_vs_root_relative,resource,QMOF,7,0,117640,0,0.0,0.0
+corrected_vs_root_relative,resource,All,509,0,11789082,0,0.0,0.0
+corrected_vs_root_relative,resource_subtype,ARC-MOF,22,0,10550918,0,0.0,0.0
+corrected_vs_root_relative,resource_subtype,CSD-derived context,6,0,39982,0,0.0,0.0
+corrected_vs_root_relative,resource_subtype,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+corrected_vs_root_relative,resource_subtype,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+corrected_vs_root_relative,resource_subtype,MOSAEC-DB,21,0,937319,0,0.0,0.0
+corrected_vs_root_relative,resource_subtype,Other/unknown,56,0,19333,0,0.0,0.0
+corrected_vs_root_relative,resource_subtype,QMOF,7,0,117640,0,0.0,0.0
+corrected_vs_root_relative,resource_subtype,All,509,0,11789082,0,0.0,0.0
+corrected_vs_root_relative,role,ARC-MOF,22,0,10550918,0,0.0,0.0
+corrected_vs_root_relative,role,CSD-derived context,6,0,39982,0,0.0,0.0
+corrected_vs_root_relative,role,CoRE MOF 2024,395,0,123877,0,0.0,0.0
+corrected_vs_root_relative,role,CoRE MOF 2025 metadata,2,0,13,0,0.0,0.0
+corrected_vs_root_relative,role,MOSAEC-DB,21,0,937319,0,0.0,0.0
+corrected_vs_root_relative,role,Other/unknown,56,0,19333,0,0.0,0.0
+corrected_vs_root_relative,role,QMOF,7,0,117640,0,0.0,0.0
+corrected_vs_root_relative,role,All,509,0,11789082,0,0.0,0.0
+corrected_vs_root_relative,ionic_context,ARC-MOF,22,9,10550918,5032728,40.91,47.7
+corrected_vs_root_relative,ionic_context,CSD-derived context,6,5,39982,37673,83.33,94.22
+corrected_vs_root_relative,ionic_context,CoRE MOF 2024,395,148,123877,53315,37.47,43.04
+corrected_vs_root_relative,ionic_context,CoRE MOF 2025 metadata,2,1,13,3,50.0,23.08
+corrected_vs_root_relative,ionic_context,MOSAEC-DB,21,0,937319,0,0.0,0.0
+corrected_vs_root_relative,ionic_context,Other/unknown,56,0,19333,0,0.0,0.0
+corrected_vs_root_relative,ionic_context,QMOF,7,0,117640,0,0.0,0.0
+corrected_vs_root_relative,ionic_context,All,509,163,11789082,5123719,32.02,43.46

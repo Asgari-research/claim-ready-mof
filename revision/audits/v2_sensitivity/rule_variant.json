@@ -1,0 +1,19 @@
+{
+  "variant": "corrected",
+  "data_root": "~/crmof_data",
+  "replaced": [
+    "resource_of",
+    "resource_subtype_of",
+    "role_of",
+    "row_flags (ionic line only)"
+  ],
+  "ionic_keywords": [
+    "charged",
+    "ion",
+    "ionic",
+    "ions",
+    "salt",
+    "salts"
+  ],
+  "ionic_test": "whole-token match inside the data root"
+}

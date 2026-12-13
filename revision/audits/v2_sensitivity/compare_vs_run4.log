@@ -1,0 +1,26 @@
+Building publication assets in ~/crmof_runs/v2_corrected_20261201/publication_assets
+FAILED (exit 1); see ~/crmof_runs/v2_corrected_20261201/vs_run4/publication_assets.log
+IDENTICAL                      Figure_1_framework
+IDENTICAL                      Figure_2a_resource_summary
+IDENTICAL                      Figure_2b_modality_presence
+IDENTICAL                      Figure_2c_missingness_composition
+IDENTICAL                      Figure_2d_readiness_scores
+IDENTICAL                      Figure_3a_domain_evidence_observability
+IDENTICAL                      Figure_3b_validation_observability_regimes
+IDENTICAL                      Figure_3c_charge_status
+IDENTICAL                      Figure_3d_representative_rule_cards
+IDENTICAL                      Figure_4a_claim_readiness_map
+IDENTICAL                      Figure_4b_claim_risk_matrix
+IDENTICAL                      Figure_4c_score_weight_sensitivity
+IDENTICAL                      publication_figure_style_sheet
+IDENTICAL                      Figure_4c_score_sensitivity
+IDENTICAL                      SI_Table_S15_representative_rule_cards
+IDENTICAL                      SI_Table_S1_complete_file_level_profile
+IDENTICAL                      SI_Table_S2_complete_column_level_profile
+IDENTICAL                      SI_Table_S3_join_accounting
+IDENTICAL                      SI_Table_S8_trust_flags_by_metal
+
+Wrote ~/crmof_runs/v2_corrected_20261201/vs_run4/REPRODUCIBILITY_REPORT.md
+status
+IDENTICAL             19
+NOT_FOUND_IN_RERUN     7

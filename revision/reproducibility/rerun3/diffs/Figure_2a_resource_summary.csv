@@ -1,0 +1,3 @@
+kind,archived,rerun,rel_diff,resource
+value differs: rows,39982.0,41537.0,0.03889250162573158,CSD-derived context
+value differs: total_size_mb,7.559804916381836,7.617029190063477,0.007569543700477984,CSD-derived context

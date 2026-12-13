@@ -1,0 +1,36 @@
+% Proposed new SI section (Uzair, 8 December 2026). Requires \usepackage{booktabs}.
+\section{Reproduction of the published analysis}
+\label{sec:SI-repro}
+
+\subsection{Inputs}
+The original analysis read 509 files from a local data folder that was not distributed. We rebuilt this folder from the public sources with a fetch script that records the source, version, size and SHA-256 checksum of every file in a data manifest. Of the 509 files, 508 match the original by size and checksum. The four CSD MOF Collection sheets that are publicly available today come from a newer CSD release, so the historical 6.01 copies were obtained from the authors; they are not redistributed because of the CSD licence. The remaining file, an inventory of the original data archive, is private and could not be recovered.
+
+\subsection{Reruns and comparison}
+The analysis code used for the publication was run unchanged, with random seed 42 and the published settings, on Linux (the original run used Windows 10 and Python 3.11). The numerical packages had the same versions as the original run (NumPy 2.4.6, pandas 3.0.3, scikit-learn 1.9.0 and SciPy 1.17.1). The data folder was placed under a path that contains none of the substrings searched by the original file classification (Section~\ref{sec:SI-chem}). A full run took 34~h on a four-core workstation.
+
+Each of the 30 archived figure-source tables was compared with the rerun. Tables with a unique key (25 of the 27 that could be compared) were aligned row by row on that key; Figure~5d and Supplementary Table~S15 have no unique key and were compared through summaries of every column. A table is called identical when every shared value agrees to a relative tolerance of $10^{-6}$ and the rows and columns match, and close when at least 99\,\% of values agree to $10^{-3}$ and at most 1\,\% of rows are unmatched. Columns that record run times or file dates are excluded.
+
+\subsection{Results}
+Table~\ref{tab:SI-repro-summary} summarises the comparison. Twenty-three tables are identical, including every table behind Figures~1 to 3, 4a, 4b, 5 and 6 and Supplementary Tables~S2, S3, S8 and S15.
+
+\begin{table}[htbp]
+\centering
+\caption{Comparison of the rerun with the 30 archived figure-source tables.}
+\label{tab:SI-repro-summary}
+\small
+\begin{tabular}{@{}llp{8.2cm}@{}}
+\toprule
+Result & Tables & Explanation \\
+\midrule
+Identical & 23 & All values agree. \\
+Close & 2 & Supplementary Table~S1 lacks the row of the private inventory file; Supplementary Table~S6 differs in 43 of 60\,000 values (see below). \\
+Different & 2 & The two score-sensitivity tables behind Figure~4c differ in 5 of 35 values, all through the score of the ``Other/unknown'' resource, which includes the inventory file. The mean ranks of two other resources shift with it because ranks are relative. The largest relative change is 1.9\,\%. \\
+Not reproducible & 3 & Supplementary Tables~S0, S0b and S0c are built from the private inventory file only. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Determinism and the remaining differences in Table S6}
+A second full rerun with four OpenMP threads instead of one reproduced the first rerun exactly in all 27 compared tables, including all 60\,000 values of Supplementary Table~S6. The analysis is therefore deterministic on this platform, and thread count does not affect the results.
+
+The 43 values of Supplementary Table~S6 that differ from the archive share one pattern. All belong to the histogram-based gradient-boosting model and to ranking metrics (normalised discounted cumulative gain at 10\,\% for 25 values, top-10\,\% recovery for 14 and top-5\,\% recovery for 4), 41 on random splits and 2 on descriptor-grouped splits, all for ARC-MOF adsorption tasks. The median relative difference is 0.36\,\% and the largest 22\,\%, which corresponds to one or two structures entering or leaving the top set of about 600. Error metrics and the Spearman correlation agree exactly for the same models. Because the package versions are the same, we attribute these values to tied predictions: the ranking metrics select the top structures with a sort whose order among equal values is not fixed, and gradient-boosted trees assign identical predictions to many structures. [To be updated with the result of the tie-sensitivity check.]

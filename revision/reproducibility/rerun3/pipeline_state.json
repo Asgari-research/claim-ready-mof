@@ -1,0 +1,196 @@
+{
+  "created": "2026-11-25T14:50:07",
+  "completed_steps": {
+    "profile_inputs": {
+      "status": "ok",
+      "seconds": 1204.2464785575867,
+      "finished": "2026-11-25T15:10:12",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/profiles/file_level_profile.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/profiles/column_level_profile.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/profiles/target_column_context_catalog.csv"
+      ]
+    },
+    "normalize_targets": {
+      "status": "ok",
+      "seconds": 415.5784180164337,
+      "finished": "2026-11-25T15:17:07",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/normalized_target_catalog.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/canonical_mof_index.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/normalized_target_context_catalog.csv"
+      ]
+    },
+    "identifier_join_audit": {
+      "status": "ok",
+      "seconds": 390.36193466186523,
+      "finished": "2026-11-25T15:23:38",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/identifier_candidate_summary.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/join_accounting.csv"
+      ]
+    },
+    "chemistry_trust": {
+      "status": "ok",
+      "seconds": 322.3283317089081,
+      "finished": "2026-11-25T15:29:00",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/trust_flags.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/representative_rule_cards.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/trust_regime_summary.csv"
+      ]
+    },
+    "resource_scores": {
+      "status": "ok",
+      "seconds": 3.2403030395507812,
+      "finished": "2026-11-25T15:29:03",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/resource_scores.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/benchmark_risk_matrix.csv"
+      ]
+    },
+    "descriptor_joined_ml": {
+      "status": "ok",
+      "seconds": 47482.765386104584,
+      "finished": "2026-11-26T04:40:26",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/descriptor_target_join_diagnostics.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/descriptor_joined_ml_metrics_summary.csv"
+      ]
+    },
+    "ml_stress_test": {
+      "status": "ok",
+      "seconds": 9439.657773733139,
+      "finished": "2026-11-26T07:17:46",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/ml_metrics_summary.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/processed/ranking_stability.csv"
+      ]
+    },
+    "make_tables": {
+      "status": "ok",
+      "seconds": 87.52090334892273,
+      "finished": "2026-11-26T07:19:13",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/tables/main/Main_Table_1_resource_atlas.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/source_data/final_source_data_map.csv",
+        "~/crmof_runs/rerun_20261125_pathsafe/source_data/publication_figure_style_sheet.csv"
+      ]
+    },
+    "make_figures": {
+      "status": "ok",
+      "seconds": 59.03913378715515,
+      "finished": "2026-11-26T07:20:12",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/figures/main/Figure_1_claim_readiness_framework.pdf",
+        "~/crmof_runs/rerun_20261125_pathsafe/figures/main/Figure_5_ml_stress_test.pdf",
+        "~/crmof_runs/rerun_20261125_pathsafe/figures/main/Figure_6_decision_framework.pdf"
+      ]
+    },
+    "write_reports": {
+      "status": "ok",
+      "seconds": 3.9558935165405273,
+      "finished": "2026-11-26T07:20:16",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/reports/analysis_report.md",
+        "~/crmof_runs/rerun_20261125_pathsafe/reports/final_publication_wrapup_report.md",
+        "~/crmof_runs/rerun_20261125_pathsafe/logs/run_environment.json"
+      ]
+    },
+    "journal_submission": {
+      "status": "ok",
+      "seconds": 2.650053024291992,
+      "finished": "2026-11-26T07:20:19",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/journal_submission/README_JOURNAL_SUBMISSION.md",
+        "~/crmof_runs/rerun_20261125_pathsafe/journal_submission/journal_submission_compact_report.zip"
+      ]
+    },
+    "github_audit": {
+      "status": "ok",
+      "seconds": 7.252875566482544,
+      "finished": "2026-11-26T07:20:26",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/github_audit/README_GITHUB_DATA_MANUAL.md",
+        "~/crmof_runs/rerun_20261125_pathsafe/github_audit/github_preparation_compact_report.zip"
+      ]
+    },
+    "zip_package": {
+      "status": "ok",
+      "seconds": 318.4950199127197,
+      "finished": "2026-11-26T07:25:44",
+      "signature": "c052079ccb0dc386",
+      "outputs": [
+        "~/crmof_runs/rerun_20261125_pathsafe/chemistry_ready_mof_analysis_outputs_package.zip"
+      ]
+    }
+  },
+  "config": {
+    "data_root": "~/crmof_data",
+    "out_dir": "~/crmof_runs/rerun_20261125_pathsafe",
+    "inventory_report": null,
+    "save_mode": "balanced",
+    "ram_mode": "light",
+    "comprehensive_level": "thorough",
+    "n_jobs": 1,
+    "random_seed": 42,
+    "force": true,
+    "resume": true,
+    "profile_only": false,
+    "skip_ml": false,
+    "target_column": null,
+    "id_column": null,
+    "max_files": null,
+    "file_pattern": null,
+    "skip_row_count": false,
+    "no_zip": false,
+    "save": {
+      "csv": true,
+      "pkl": true,
+      "parquet": true,
+      "xlsx": true,
+      "pdf": true,
+      "png": true,
+      "svg": true,
+      "models": false,
+      "zip": true
+    },
+    "ram": {
+      "profile_nrows": 50000,
+      "max_loaded_rows": 120000,
+      "max_model_rows": 60000,
+      "max_features": 500,
+      "full_mb": 150,
+      "count_large": true
+    },
+    "level": {
+      "repeats": 10,
+      "models": [
+        "dummy",
+        "ridge",
+        "hgb",
+        "randomforest",
+        "extratrees"
+      ],
+      "splits": [
+        "random",
+        "grouped"
+      ],
+      "sensitivity": 300,
+      "targets": 5,
+      "cards": 40
+    }
+  }
+}

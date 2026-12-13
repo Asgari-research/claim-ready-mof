@@ -1,0 +1,22 @@
+resource,field,value,baseline,corrected,resource_rows,change
+CSD-derived context,charge_balance_status,not_observable,25285,25285,25285,0
+CoRE MOF 2024,charge_balance_status,not_observable,28132,28132,28132,0
+MOSAEC-DB,charge_balance_status,neutral_or_balanced,110460,110460,198176,0
+MOSAEC-DB,charge_balance_status,nonzero_charge_uncertain,13555,13555,198176,0
+MOSAEC-DB,charge_balance_status,not_observable,74161,74161,198176,0
+Other/unknown,charge_balance_status,not_observable,5311,5311,5311,0
+QMOF,charge_balance_status,not_observable,20372,20372,20372,0
+CSD-derived context,trust_regime_row,uncertain_unobservable,25285,25285,25285,0
+CoRE MOF 2024,trust_regime_row,validated_not_observable,28132,28132,28132,0
+MOSAEC-DB,trust_regime_row,flagged_or_inconsistent,13555,13555,198176,0
+MOSAEC-DB,trust_regime_row,validated_not_observable,184621,184621,198176,0
+Other/unknown,trust_regime_row,uncertain_unobservable,5311,5311,5311,0
+QMOF,trust_regime_row,uncertain_observable,18670,18670,20372,0
+QMOF,trust_regime_row,uncertain_unobservable,1702,1702,20372,0
+CSD-derived context,likely_ionic_context_from_file,True,25285,0,25285,-25285
+CoRE MOF 2024,likely_ionic_context_from_file,False,28023,28032,28132,9
+CoRE MOF 2024,likely_ionic_context_from_file,True,109,100,28132,-9
+MOSAEC-DB,likely_ionic_context_from_file,False,198176,198176,198176,0
+Other/unknown,likely_ionic_context_from_file,False,5311,5311,5311,0
+QMOF,likely_ionic_context_from_file,False,20372,20372,20372,0
+CSD-derived context,likely_ionic_context_from_file,False,0,25285,25285,25285

@@ -1,0 +1,37 @@
+% Proposed new SI section (Uzair, 8 December 2026). Requires \usepackage{booktabs}.
+\section{Path-independent file classification}
+\label{sec:SI-chem}
+
+\subsection{Historical rules}
+The original code labels each input file with a resource, a role and an ionic context from its path. The ionic context is true when the absolute path contains any of the substrings \texttt{ion}, \texttt{charged}, \texttt{salt} or \texttt{ncr}, and several roles are assigned by similar substring tests. In the chemistry-trust stage the ionic context decides how a non-zero net charge is labelled: as an expected charged context when the file is ionic, and as an uncertain charge otherwise.
+
+Because the test uses the absolute path, the labels depend on where the data are installed. Under a folder whose name contains ``ion'' (for example ``Professional''), all 509 inputs were classified as ionic, and the role of 93 files (827\,713 rows) and the ionic context of 335 files (6\,641\,105 rows) changed relative to a neutral folder. The substring test also matches unrelated words inside the data folder: ``adsorption'', ``collection'', ``optimization'', ``automation'' and ``purification'' all contain ``ion'', and the CoRE MOF NCR diagnostic files contain ``ncr''.
+
+\subsection{Corrected rules}
+The corrected rules evaluate the original tests on the path inside the data folder only, which removes the dependence on the install location, and replace the ionic-context test by a match on whole path tokens (\texttt{ion}, \texttt{ions}, \texttt{ionic}, \texttt{charged}, \texttt{salt}, \texttt{salts}) without \texttt{ncr}. The original code is unchanged; a separate runner substitutes the corrected rules when the analysis is run.
+
+Applied to the 509 inputs of the published run, the data-folder-relative rules reproduce the published resource and role of every file. The token rule changes the ionic context of 163 files (5\,123\,719 rows) from ionic to not ionic (Table~\ref{tab:SI-chem-files}), and changes no resource or role.
+
+\begin{table}[htbp]
+\centering
+\caption{Files whose ionic context changes under the corrected token rule, by resource.}
+\label{tab:SI-chem-files}
+\small
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Resource & Files & Rows & Main reason for the historical label \\
+\midrule
+CoRE MOF 2024 & 148 & 53\,315 & ``ion'' in ``optimization'' and ``automation''; NCR files \\
+ARC-MOF & 9 & 5\,032\,728 & ``ion'' in ``adsorption'' and ``purification'' \\
+CSD-derived context & 5 & 37\,673 & ``ion'' in ``collection'' \\
+CoRE MOF 2025 metadata & 1 & 3 & NCR file \\
+\midrule
+Total & 163 & 5\,123\,719 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Effect on the published results}
+We reran the analysis up to and including all tables and figures, with the machine-learning stages switched off, using the corrected rules and the same inputs, and compared every output with the reference rerun of Section~\ref{sec:SI-repro}. All 19 tables produced are identical, including Supplementary Tables~S1, S2, S3, S8 and S15 and the sources of Figures~1 to 4. In the row-level chemistry-trust table (277\,276 rows), the ionic context changes for all 25\,285 CSD-derived rows and for 9 CoRE MOF 2024 rows, and the charge-balance status and the trust regime do not change for any row. Since the ionic context only affects rows with a non-zero net charge, none of the relabelled rows carries one.
+
+The corrected rules therefore remove a real misclassification without changing any published table or figure. The differences reported by earlier reruns came from the install location, which the data-folder-relative rules remove. Whether the corrected labels are chemically correct for every file is a separate question, which we address with an independent stratified check [to be agreed with N. and S.].
