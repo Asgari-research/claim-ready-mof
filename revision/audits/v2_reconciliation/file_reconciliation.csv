@@ -1,0 +1,510 @@
+relative_path,archived_resource,archived_role,rows,changed,scanned,trust_rows,ionic_flag_true_rows,charge_observable_rows
+data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Framework details.csv,CSD-derived context,curation_or_validation,15450,True,True,15450,15450,0
+data_raw/csd_mof_collection/other/extracted/csd_modified/CSD-modified/CR_data_CSD_modified_20250227.csv,CSD-derived context,curation_or_validation,9848,True,True,9835,9835,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/structure_information.csv,CoRE MOF 2024,structure_or_cif_metadata,9,True,True,9,9,0
+data_raw/arc_mof/adsorption/landfill_ch4.csv,ARC-MOF,adsorption_targets,559220,True,False,0,0,0
+data_raw/arc_mof/adsorption/landfill_co2.csv,ARC-MOF,adsorption_targets,559220,True,False,0,0,0
+data_raw/arc_mof/adsorption/methane.csv,ARC-MOF,adsorption_targets,559220,True,False,0,0,0
+data_raw/arc_mof/adsorption/methane_purification_ch4.csv,ARC-MOF,adsorption_targets,559219,True,False,0,0,0
+data_raw/arc_mof/adsorption/methane_purification_co2.csv,ARC-MOF,adsorption_targets,559219,True,False,0,0,0
+data_raw/arc_mof/adsorption/post_comb_vsa_co2.csv,ARC-MOF,adsorption_targets,559220,True,False,0,0,0
+data_raw/arc_mof/adsorption/post_comb_vsa_n2.csv,ARC-MOF,adsorption_targets,559220,True,False,0,0,0
+data_raw/arc_mof/adsorption/pre_comb_4040_co2.csv,ARC-MOF,adsorption_targets,559095,True,False,0,0,0
+data_raw/arc_mof/adsorption/pre_comb_4040_h2.csv,ARC-MOF,adsorption_targets,559095,True,False,0,0,0
+data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Frameworks with hydrogen added.csv,CSD-derived context,curation_or_validation,4411,True,False,0,0,0
+data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Suspect chemistry frameworks.csv,CSD-derived context,curation_or_validation,1010,True,False,0,0,0
+data_raw/csd_mof_collection/other/extracted/csd_modified/CSD-modified/NCR_data_CSD_modified_20250227.xlsx,CSD-derived context,curation_or_validation,6954,True,False,0,0,0
+data_raw/core_mof_2024/diagnostics/ncr_asr_si.xlsx,CoRE MOF 2024,curation_or_validation,2011,True,False,0,0,0
+data_raw/core_mof_2024/diagnostics/ncr_fsr_si.xlsx,CoRE MOF 2024,curation_or_validation,2127,True,False,0,0,0
+data_raw/core_mof_2024/diagnostics/unmodified_check_for_ncr_si.xlsx,CoRE MOF 2024,curation_or_validation,3692,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/ASUJIJ_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/ASUJIJ_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/ASUJIJ_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/ASUJIJ_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,312,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/BOFCEG_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/BOFCEG_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/BOFCEG_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/BOFCEG_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/CIXDIZ_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,319,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/CIXDIZ_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/CIXDIZ_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/CIXDIZ_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/CIXDIZ_opt_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,319,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/CIXDIZ_opt_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/CIXDIZ_opt_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/CIXDIZ_opt_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/EZIDAV_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/EZIDAV_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/EZIDAV_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/EZIDAV_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,318,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/GIYTOY_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/GIYTOY_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,318,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/GIYTOY_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/GIYTOY_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/GIZNOT_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/GIZNOT_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/GIZNOT_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/GIZNOT_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/HURQUG_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,318,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/HURQUG_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/HURQUG_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/HURQUG_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/JICYAZ_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/JICYAZ_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/JICYAZ_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/JICYAZ_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/JUWBIO_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/JUWBIO_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/JUWBIO_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/JUWBIO_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/KOMGUP_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/KOMGUP_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/KOMGUP_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/KOMGUP_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/LETRUZ_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/LETRUZ_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,311,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/LETRUZ_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/LETRUZ_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,311,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/NEJKOG_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,310,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/NEJKOG_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,311,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/NEJKOG_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,312,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/NEJKOG_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,310,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/OTUXUX_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/OTUXUX_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/OTUXUX_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,313,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/OTUXUX_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TASYAR_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TASYAR_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TASYAR_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TASYAR_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TEQLIN_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TEQLIN_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TEQLIN_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TEQLIN_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TEQLUZ_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TEQLUZ_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,312,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TEQLUZ_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TEQLUZ_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMDAI_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMDAI_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMDAI_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMDAI_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMQOJ_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMQOJ_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMQOJ_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMQOJ_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMQUP_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMQUP_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMQUP_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMQUP_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMRAW_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMRAW_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMRAW_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMRAW_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMREA_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMREA_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMREA_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMREA_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMROK_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMROK_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,311,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMROK_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,312,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMROK_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMRUQ_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMRUQ_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMRUQ_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/TUMRUQ_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UKALID_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UKALID_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UKALID_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UKALID_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/ULAQEF_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/ULAQEF_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/ULAQEF_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/ULAQEF_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UMECUN_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UMECUN_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UMECUN_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UMECUN_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UYIHUI_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UYIHUI_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UYIHUI_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UYIHUI_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UYIJAQ_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,319,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UYIJAQ_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,318,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UYIJAQ_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/UYIJAQ_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/XORGUI_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/XORGUI_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/XORGUI_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/XORGUI_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/YAQDIF_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/YAQDIF_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/YAQDIF_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/YAQDIF_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,312,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c7ce01510k2_5_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c7ce01510k2_5_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c7ce01510k2_5_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c7ce01510k2_5_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c8ce00673c2_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c8ce00673c2_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c8ce00673c2_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c8ce00673c2_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c8ce01003j2_4_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,314,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c8ce01003j2_4_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,318,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c8ce01003j2_4_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,313,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c8ce01003j2_4_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,316,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c9cc04446a2_1_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c9cc04446a2_1_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,320,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c9cc04446a2_1_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c9cc04446a2_1_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c9cc05498g2_ASR_pacman_10_90_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,317,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c9cc05498g2_ASR_pacman_1_99_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,315,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c9cc05498g2_ASR_pacman_5_95_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,313,True,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/TSA-optimization/c9cc05498g2_ASR_pacman_DAC_TSEMO_automation.csv,CoRE MOF 2024,curation_or_validation,318,True,False,0,0,0
+data_raw/core_mof_2025/metadata/ncr_meta_data_si.json,CoRE MOF 2025 metadata,curation_or_validation,3,True,False,0,0,0
+data_raw/core_mof_2024/metadata/asr_data_si_20250204.csv,CoRE MOF 2024,curation_or_validation,1372,False,True,1372,0,0
+data_raw/core_mof_2024/metadata/fsr_data_si_20250204.csv,CoRE MOF 2024,curation_or_validation,1192,False,True,1192,0,0
+data_raw/core_mof_2024/metadata/ion_data_si_20250204.csv,CoRE MOF 2024,curation_or_validation,100,False,True,100,100,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/Lookup_table_of_nodes.csv,CoRE MOF 2024,topology_or_cluster,6461,False,True,423,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/errors/Type_1_Structures.csv,CoRE MOF 2024,topology_or_cluster,780,False,True,780,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/unique/unique_data_ASR.csv,CoRE MOF 2024,topology_or_cluster,6889,False,True,6889,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/mix_isotherms/H2O_CO2_N2_298_relaxed_top1_without_adsorbate.csv,CoRE MOF 2024,general_metadata,12,False,True,12,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/mix_isotherms/H2O_CO2_N2_calf20.csv,CoRE MOF 2024,general_metadata,12,False,True,12,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/with_H2O/CO2_298.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/with_H2O/CO2_360.5.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/with_H2O/CO2_423.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/with_H2O/N2_298.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/with_H2O/N2_360.5.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/with_H2O/N2_423.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/without_H2O/CO2_298.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/without_H2O/CO2_360.5.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/without_H2O/CO2_423.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/without_H2O/N2_298.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/without_H2O/N2_360.5.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/DFT-optimized/without_H2O/N2_423.csv,CoRE MOF 2024,general_metadata,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/H2O_CO2_N2_calf.csv,CoRE MOF 2024,general_metadata,12,False,True,12,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/data_298_423_1bar_CO2_N2_891.csv,CoRE MOF 2024,general_metadata,891,False,True,891,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2003[Ce][nia]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2003[Ce][nia]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2003[Ce][nia]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2003[Ce][nia]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2003[Ce][nia]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2003[Ce][nia]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]2_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]2_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]2_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]2_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]2_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2007[Cd][uom]3[ASR]2_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2008[Zn][nan]3[ASR]5_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2008[Zn][nan]3[ASR]5_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2008[Zn][nan]3[ASR]5_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2008[Zn][nan]3[ASR]5_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2008[Zn][nan]3[ASR]5_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2008[Zn][nan]3[ASR]5_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2011[Cd][pcu]3[ASR]3_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2011[Cd][pcu]3[ASR]3_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2011[Cd][pcu]3[ASR]3_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2011[Cd][pcu]3[ASR]3_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2011[Cd][pcu]3[ASR]3_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2011[Cd][pcu]3[ASR]3_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2012[Cd][dia]3[ASR]5_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2012[Cd][dia]3[ASR]5_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2012[Cd][dia]3[ASR]5_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2012[Cd][dia]3[ASR]5_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2012[Cd][dia]3[ASR]5_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2012[Cd][dia]3[ASR]5_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2013[Zn][nan]3[ASR]16_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2013[Zn][nan]3[ASR]16_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2013[Zn][nan]3[ASR]16_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2013[Zn][nan]3[ASR]16_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2013[Zn][nan]3[ASR]16_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2013[Zn][nan]3[ASR]16_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2014[Zn][dmc]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2014[Zn][dmc]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2014[Zn][dmc]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2014[Zn][dmc]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2014[Zn][dmc]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2014[Zn][dmc]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cd][pts]3[ASR]2_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cd][pts]3[ASR]2_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cd][pts]3[ASR]2_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cd][pts]3[ASR]2_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cd][pts]3[ASR]2_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cd][pts]3[ASR]2_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]2_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]2_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]2_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]2_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]2_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Co][crb]3[ASR]2_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]2_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]2_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]2_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]2_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]2_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]2_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]3_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]3_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]3_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]3_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]3_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Cu][crb]3[ASR]3_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]2_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]2_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]2_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]2_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]2_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]2_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]3_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]3_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]3_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]3_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]3_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][crb]3[ASR]3_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][dmc]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][dmc]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][dmc]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][dmc]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][dmc]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2015[Zn][dmc]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Co][flu]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Co][flu]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Co][flu]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Co][flu]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Co][flu]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Co][flu]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Cu][apo]3[ASR]3_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Cu][apo]3[ASR]3_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Cu][apo]3[ASR]3_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Cu][apo]3[ASR]3_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Cu][apo]3[ASR]3_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Cu][apo]3[ASR]3_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Zn][nan]3[ASR]3_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Zn][nan]3[ASR]3_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Zn][nan]3[ASR]3_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Zn][nan]3[ASR]3_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Zn][nan]3[ASR]3_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2016[Zn][nan]3[ASR]3_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]13_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]13_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]13_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]13_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]13_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]13_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]14_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]14_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]14_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]14_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]14_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2017[Cd][sql]2[ASR]14_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2018[Co][fsc]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2018[Co][fsc]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2018[Co][fsc]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2018[Co][fsc]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2018[Co][fsc]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2018[Co][fsc]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Cu][kgd]2[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Cu][kgd]2[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Cu][kgd]2[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Cu][kgd]2[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Cu][kgd]2[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Cu][kgd]2[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][dia]3[ASR]2_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][dia]3[ASR]2_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][dia]3[ASR]2_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][dia]3[ASR]2_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][dia]3[ASR]2_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][dia]3[ASR]2_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][nan]3[ASR]6_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][nan]3[ASR]6_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][nan]3[ASR]6_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][nan]3[ASR]6_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][nan]3[ASR]6_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2019[Zn][nan]3[ASR]6_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][bey]2[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][bey]2[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][bey]2[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][bey]2[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][bey]2[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][bey]2[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][nan]3[ASR]11_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][nan]3[ASR]11_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][nan]3[ASR]11_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][nan]3[ASR]11_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][nan]3[ASR]11_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2020[Zn][nan]3[ASR]11_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]15_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]15_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]15_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]15_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]15_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]15_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]16_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]16_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]16_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]16_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]16_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]16_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]9_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]9_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]9_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]9_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]9_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Co][nan]3[ASR]9_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Cu][rtl]3[ASR]2_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Cu][rtl]3[ASR]2_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Cu][rtl]3[ASR]2_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Cu][rtl]3[ASR]2_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Cu][rtl]3[ASR]2_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Cu][rtl]3[ASR]2_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Zn][dmc]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Zn][dmc]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Zn][dmc]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Zn][dmc]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Zn][dmc]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2021[Zn][dmc]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2022[Zn][sra]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2022[Zn][sra]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2022[Zn][sra]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2022[Zn][sra]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2022[Zn][sra]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2022[Zn][sra]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2023[Mn][fsc]3[ASR]1_CO2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2023[Mn][fsc]3[ASR]1_CO2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2023[Mn][fsc]3[ASR]1_CO2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2023[Mn][fsc]3[ASR]1_N2_298.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2023[Mn][fsc]3[ASR]1_N2_360.5.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/single_isotherms/2023[Mn][fsc]3[ASR]1_N2_423.csv,CoRE MOF 2024,adsorption_targets,34,False,True,34,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/top35_info.xlsx,CoRE MOF 2024,general_metadata,35,False,True,35,0,0
+data_raw/core_mof_2024/water_gemc/extracted/water/widom.xlsx,CoRE MOF 2024,general_metadata,8857,False,True,8857,0,0
+data_raw/mosaec_db/database/mosaec_db.csv,MOSAEC-DB,general_metadata,124469,False,True,120000,0,74964
+data_raw/mosaec_db/database/mosaec_db.xlsx,MOSAEC-DB,general_metadata,50000,False,True,78176,0,49051
+data_raw/mofsimplify/5737968/SciData/SciData/json/solvent_removal/solvent_removal_stability.json,Other/unknown,general_metadata,2179,False,True,2179,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/json/thermal/thermal_stability.json,Other/unknown,general_metadata,3132,False,True,3132,0,0
+data_raw/qmof/main_archive/extracted/qmof_database/qmof_database/qmof.csv,QMOF,quantum_properties,20372,False,True,20372,0,0
+data_raw/arc_mof/clean_data/clean_data.csv,ARC-MOF,general_metadata,263744,False,False,0,0,0
+data_raw/arc_mof/clusters/flig_clusters.csv,ARC-MOF,topology_or_cluster,472571,False,False,0,0,0
+data_raw/arc_mof/clusters/func_clusters.csv,ARC-MOF,topology_or_cluster,405633,False,False,0,0,0
+data_raw/arc_mof/clusters/geo_clusters.csv,ARC-MOF,topology_or_cluster,521316,False,False,0,0,0
+data_raw/arc_mof/clusters/mc_clusters.csv,ARC-MOF,topology_or_cluster,472571,False,False,0,0,0
+data_raw/arc_mof/descriptors/arc_mof_dim.csv,ARC-MOF,descriptor_matrix,279610,False,False,0,0,0
+data_raw/arc_mof/descriptors/geometric_properties.csv,ARC-MOF,descriptor_matrix,521316,False,False,0,0,0
+data_raw/arc_mof/descriptors/racs.csv,ARC-MOF,descriptor_matrix,472571,False,False,0,0,0
+data_raw/arc_mof/descriptors/rdfs.csv,ARC-MOF,descriptor_matrix,279609,False,False,0,0,0
+data_raw/arc_mof/diversity_sets/func_diverse_set.csv,ARC-MOF,duplicate_or_diversity,149999,False,False,0,0,0
+data_raw/arc_mof/diversity_sets/mc_diverse_set.csv,ARC-MOF,duplicate_or_diversity,20000,False,False,0,0,0
+data_raw/arc_mof/process/overall_process.csv,ARC-MOF,process_targets,1395025,False,False,0,0,0
+data_raw/arc_mof/topology/all_topology_lists.csv,ARC-MOF,topology_or_cluster,264225,False,False,0,0,0
+data_raw/csd_mof_collection/csd_mof_collection/extracted/csd_mof_collection_601/CSD_MOF_Collection/Charged frameworks.csv,CSD-derived context,curation_or_validation,2309,False,False,0,0,0
+data_raw/core_mof_2024/diagnostics/ncr_ion_si.xlsx,CoRE MOF 2024,curation_or_validation,136,False,False,0,0,0
+data_raw/core_mof_2024/duplicate_checks/asr_fsr_check.csv,CoRE MOF 2024,curation_or_validation,5112,False,False,0,0,0
+data_raw/core_mof_2024/metadata/12089_recommended_screening_list.csv,CoRE MOF 2024,curation_or_validation,12089,False,False,0,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/errors/ASR_mofid.csv,CoRE MOF 2024,topology_or_cluster,8854,False,False,0,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/errors/Ion_mofid.csv,CoRE MOF 2024,topology_or_cluster,713,False,False,0,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/errors/Type_2_Structures.csv,CoRE MOF 2024,topology_or_cluster,348,False,False,0,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/errors/final_nodes_details.json,CoRE MOF 2024,topology_or_cluster,0,False,False,0,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/refcode_groupby_node.json,CoRE MOF 2024,topology_or_cluster,3,False,False,0,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/unique/same_ASR_MOFs_check.xlsx,CoRE MOF 2024,topology_or_cluster,3,False,False,0,0,0
+data_raw/core_mof_2024/mofid/extracted/mofid_v2/mofid-v2/unique/summary.csv,CoRE MOF 2024,topology_or_cluster,689,False,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/AIMD/with_co2/windows.json,CoRE MOF 2024,general_metadata,3,False,False,0,0,0
+data_raw/core_mof_2024/tsa/extracted/tsa/TSA/AIMD/with_h2o/windows.json,CoRE MOF 2024,general_metadata,3,False,False,0,0,0
+data_raw/core_mof_2024/water_gemc/extracted/water/water_data.xlsx,CoRE MOF 2024,general_metadata,8448,False,False,0,0,0
+data_raw/core_mof_2025/metadata/cr_meta_data_si.json,CoRE MOF 2025 metadata,general_metadata,10,False,False,0,0,0
+data_raw/mosaec_db/descriptors/extracted/descriptors/descriptors/APRDF_mosaec-db.csv,MOSAEC-DB,descriptor_matrix,116681,False,False,0,0,0
+data_raw/mosaec_db/descriptors/extracted/descriptors/descriptors/GEOM_mosaec-db.csv,MOSAEC-DB,descriptor_matrix,124469,False,False,0,0,0
+data_raw/mosaec_db/descriptors/extracted/descriptors/descriptors/PHOM_mosaec-db.csv,MOSAEC-DB,descriptor_matrix,124467,False,False,0,0,0
+data_raw/mosaec_db/descriptors/extracted/descriptors/descriptors/RAC_mosaec-db.csv,MOSAEC-DB,descriptor_matrix,111764,False,False,0,0,0
+data_raw/mosaec_db/misc_data/extracted/misc_data/misc_data/PDD_duplicate_thresh0.15.csv,MOSAEC-DB,descriptor_matrix,124469,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-charged-func-3k.csv,MOSAEC-DB,general_metadata,3000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-charged-geom-3k.csv,MOSAEC-DB,descriptor_matrix,3000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-charged-ligand-3k.csv,MOSAEC-DB,general_metadata,3000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-charged-linker-3k.csv,MOSAEC-DB,general_metadata,3000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-charged-metal-3k.csv,MOSAEC-DB,general_metadata,3000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-charged-phom-3k.csv,MOSAEC-DB,descriptor_matrix,3000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-charged-sbu-3k.csv,MOSAEC-DB,general_metadata,3000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-neutral-func-20k.csv,MOSAEC-DB,general_metadata,20000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-neutral-geom-20k.csv,MOSAEC-DB,descriptor_matrix,20000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-neutral-ligand-20k.csv,MOSAEC-DB,general_metadata,20000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-neutral-linker-20k.csv,MOSAEC-DB,general_metadata,20000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-neutral-metal-20k.csv,MOSAEC-DB,general_metadata,20000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-neutral-phom-20k.csv,MOSAEC-DB,descriptor_matrix,20000,False,False,0,0,0
+data_raw/mosaec_db/subsets/extracted/subsets/subsets/details_sampling/diverse-neutral-sbu-20k.csv,MOSAEC-DB,general_metadata,20000,False,False,0,0,0
+PROJECT_DATA_ARCHIVE_STRUCTURE_AND_CONTENTS.txt,Other/unknown,structure_or_cif_metadata,0,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_40_elsevier_MOFs.csv,Other/unknown,general_metadata,39,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/AVAQIX.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/AVIHIY.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/AVIHOE.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/BIBBUL.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/CODNAM.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/DIVSUY.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/ELAZEX.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/FESTUT.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/FUBNOH.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/GAJTOC.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/GAJTUI.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/GOYYEA.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/HEBTAL.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/IRAHUF.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/LADHEF.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/LIJXEI.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/MUFJAZ.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/NOPJUZ.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/OGAGAF.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/OGAGIN.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/OGIBOV.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/OQUCOU.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/OROLUD.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/ORUKET.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/ORULEU.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/PENNUT.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/POLBUN.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/QAVYUJ.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/RUZCOF.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/SEZPOE.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/TEJGAS.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/TEJGEW.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/TUMDAI.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/TUMQID.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/UTUMAY.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/UXINAR.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/XANDAU.csv,Other/unknown,general_metadata,5,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/XEJWUG.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/XEJXAN.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/blinded_test_set/blinded_TGA/XEKMIL.csv,Other/unknown,general_metadata,4,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/models/solvent/test.csv,Other/unknown,general_metadata,436,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/models/solvent/train.csv,Other/unknown,general_metadata,1394,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/models/solvent/val.csv,Other/unknown,general_metadata,349,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/models/thermal/test.csv,Other/unknown,general_metadata,626,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/models/thermal/train.csv,Other/unknown,general_metadata,2005,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/models/thermal/val.csv,Other/unknown,general_metadata,501,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/not_labeled_structures/SSD_conflicting_solvent_labels.csv,Other/unknown,structure_or_cif_metadata,1558,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/not_labeled_structures/SSD_eliminated_RAC_duplicates.csv,Other/unknown,structure_or_cif_metadata,110,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/not_labeled_structures/TGA_keywords_no_TGA_data.csv,Other/unknown,structure_or_cif_metadata,861,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/separate_files/solvent_removal_stability/full_SSD_data.csv,Other/unknown,general_metadata,2752,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/separate_files/solvent_removal_stability/randomly_sampled_100_hand_labeled_SSD.csv,Other/unknown,general_metadata,99,False,False,0,0,0
+data_raw/mofsimplify/5737968/SciData/SciData/separate_files/thermal_stability/full_TSD_data.csv,Other/unknown,general_metadata,3131,False,False,0,0,0
+data_raw/qmof/main_archive/extracted/qmof_database/qmof_database/qmof.json,QMOF,quantum_properties,20372,False,False,0,0,0
+data_raw/qmof/main_archive/extracted/qmof_database/qmof_database/qmof_structure_data.json,QMOF,structure_or_cif_metadata,20372,False,False,0,0,0
+data_raw/qmof/thermo_archive/extracted/qmof_thermo_database/qmof_thermo_database/qmof_thermo.json,QMOF,quantum_properties,20373,False,False,0,0,0
+data_raw/qmof/thermo_archive/extracted/qmof_thermo_database/qmof_thermo_database/qmof_thermo_structures.json,QMOF,structure_or_cif_metadata,20373,False,False,0,0,0
+data_raw/qmof/thermo_archive/extracted/qmof_thermo_database/qmof_thermo_database/reference_thermo.json,QMOF,quantum_properties,7889,False,False,0,0,0
+data_raw/qmof/thermo_archive/extracted/qmof_thermo_database/qmof_thermo_database/reference_thermo_structures.json,QMOF,structure_or_cif_metadata,7889,False,False,0,0,0
