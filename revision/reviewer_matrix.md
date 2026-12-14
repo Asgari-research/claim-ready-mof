@@ -14,6 +14,6 @@ Owners are proposals until confirmed at the first coordination meeting.
 | R2.3 | Feature selection before splitting | Uzair; Natalia + Shayan interpret | Pre-split screening confirmed (`test_R2_3_*`); train-only pipeline in `claimready_fixes/screening.py` | IN PROGRESS |
 | R2.4 | Stronger grouped holdout | Natalia + Shayan define; Uzair runs | Needs metal/topology/family metadata | PENDING EVIDENCE |
 | R2.6 | S(g1) and adsorption conditions | Shayan; Uzair trace checks | Needs ARC-MOF source rows | BLOCKED (inputs) |
-| R3.1 | Free CSD MOF compatibility + data manifest | Uzair | Data manifest in `docs/DATA_MANIFEST.md` (508 of 509 inputs by size and SHA-256); the public CSD MOF Collection is a newer release, so the historical 6.01 sheets were obtained from the authors and reproduce every dependent table (rerun 4) | HANDED OFF |
+| R3.1 | Free CSD MOF compatibility + data manifest | Uzair | Data manifest in `docs/DATA_MANIFEST.md` (508 of 509 inputs match the historical file sizes; historical checksums were not recorded); the public CSD MOF Collection is a newer release, so the historical 6.01 sheets were obtained from the authors and reproduce every dependent table (rerun 4) | HANDED OFF |
 | R3.2 | Folder READMEs | Uzair; Natalia reviews | `revision/README.md` added | IN PROGRESS |
 | R3.4 | Directory naming conventions + tests | Uzair; Shayan + Natalia | Root-relative token rules with tests (`claimready_fixes/path_rules.py`, `tests/test_path_rules.py`); folder conventions still to document | IN PROGRESS |

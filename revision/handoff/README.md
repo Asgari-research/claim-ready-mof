@@ -19,7 +19,7 @@ results below: `97b864c` (rerun 4), `21ed9c8` (V2 sensitivity), `9417d8e` (V8). 
 
 ## Validation outputs
 
-- **Inputs.** 508 of the 509 historical inputs rebuilt and matched by size and SHA-256 (`docs/DATA_MANIFEST.md`), including the four CSD 6.01 sheets obtained from the authors. The private archive inventory `PROJECT_DATA_ARCHIVE_STRUCTURE_AND_CONTENTS.txt` is the only missing input.
+- **Inputs.** 508 of the 509 historical inputs rebuilt and matched to the historical file sizes (`docs/DATA_MANIFEST.md`), including the four CSD 6.01 sheets obtained from the authors. The historical run recorded sizes only, so byte identity with the original files cannot be shown; the SHA-256 values in the manifest are of the rebuilt files and fix them for future reruns. The private archive inventory `PROJECT_DATA_ARCHIVE_STRUCTURE_AND_CONTENTS.txt` is the only missing input.
 - **Rerun 4 against the archive** (30 figure-source tables): 23 IDENTICAL, 2 CLOSE, 2 DIFFERENT, 3 BLOCKED. Of the 27 tables compared, 25 are compared row by row on key columns and 2 (Figure 5d and SI Table S15) through column summaries, because they have no unique key. `figure_source_status.csv` lists every table, its archived source file, the comparison level and the result of each run.
 - **Attribution of every remaining difference.**
   - SI Table S1: only the inventory file row is missing.
@@ -33,9 +33,9 @@ results below: `97b864c` (rerun 4), `21ed9c8` (V2 sensitivity), `9417d8e` (V8). 
 
 The figure-source tables behind the published figures are in `reproduce/figures/data/main` and `reproduce/figures/data/si`. Rerun 4, V8 and the V2 corrected-rule run reproduce them as listed in `figure_source_status.csv`, so no figure-source table needs replacing at this stage. Revised figure-source data will come from V7, once V3 to V6 are agreed and run. The rerun outputs themselves stay on the workstation because they contain derived CSD data (CC BY-NC-SA 4.0).
 
-## Manuscript and response drafts
+## Manuscript drafts
 
-`manuscript_drafts/` holds proposed text for the revision. It is written against the current results only and should be checked against the exact reviewer wording and the V7 manuscript before it is merged. See `manuscript_drafts/README.md`.
+`manuscript_drafts/` holds proposed manuscript and SI text for the revision. Responses to reviewers are drafted in the team's private response document, not in this repository. It is written against the current results only and should be checked against the exact reviewer wording and the V7 manuscript before it is merged. See `manuscript_drafts/README.md`.
 
 ## Outstanding checks and limitations
 

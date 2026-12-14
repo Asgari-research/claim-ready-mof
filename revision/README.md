@@ -19,7 +19,7 @@ Work for the major revision lives here. The historical baseline is **frozen**:
 | `scripts/v2_file_audit.py` | V2: classification of every input file under the historical, root-relative and corrected path rules |
 | `scripts/corrected_runner.py` | Runs the frozen pipeline with path-independent classification rules, without editing `src/` |
 | `audits/` | Outputs of the validation experiments (V2 onwards) |
-| `handoff/` | Handoff to Shayan and Natalia: status, figure-source status table, limitations, proposed manuscript and response text |
+| `handoff/` | Handoff to Shayan and Natalia: status, figure-source status table, limitations, proposed manuscript and SI text |
 
 Planned (per the master plan, created when work starts): `target_context/`,
 `joins/`, `benchmarks/`, `example/`, `figures/`, `response/`.
