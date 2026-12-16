@@ -119,12 +119,16 @@ Spearman agree exactly. The archive (`provenance/historical_run_environment.json
 `environment/requirements-historical-pinned.txt`) and the reruns (`*/pip_freeze.txt`) use the same
 NumPy 2.4.6, pandas 3.0.3, scikit-learn 1.9.0 and SciPy 1.17.1.
 
-Working hypothesis (to test): `topk()` and `ndcg()` in the frozen pipeline select the top k with
+Explanation, confirmed by the tie check: `topk()` and `ndcg()` in the frozen pipeline select the top k with
 `np.argsort`, whose order among equal values is not fixed, and HistGradientBoosting predicts identical
 values for many structures, so which tied structures fall inside the top k can differ between
-platforms. Spearman uses tie-averaged ranks and is unaffected, which matches the pattern. A
-tie-sensitivity check (refit the affected models, count ties at the top-k boundary and recompute the
-metrics under different tie orders) will confirm or reject this; it also feeds V4.
+platforms. Spearman uses tie-averaged ranks and is unaffected, which matches the pattern.
+
+Tie check (`../audits/s6_tie_check/`): a full rerun with `topk()` and `ndcg()` wrapped to return the frozen
+values and log every tie at the cut-off reproduced rerun 4 exactly (S6 identical in all 3,000 rows; 23
+identical, 2 close, 2 different, 3 blocked against the archive). All 43 archived values lie within the range
+that the tied predictions or targets allow. Ties at the cut-off affect 75.8 % of HistGradientBoosting
+ranking-metric evaluations.
 
 ## Install-folder effect (reviewer comment R1.2)
 
