@@ -23,6 +23,7 @@ Work for the major revision lives here. The historical baseline is **frozen**:
 | `scripts/tie_check_runner.py` | Runs the frozen pipeline and records how tied predictions affect top-k recovery and NDCG, without changing any output |
 | `scripts/input_layout_doc.py` | R3.4: writes `docs/INPUT_LAYOUT.md` (folder layout, labels, rules, names to avoid) from the inputs and the rules; `--check` tests it is current |
 | `scripts/tie_check_report.py` | Compares the S6 values that differ from the archive with the range that tied predictions allow |
+| `scripts/v3_sg1_trace.py` | R2.6: traces the ARC-MOF `S(g1)` column from the paired gas files (definition, direction, zero and undefined cases, condition of the first row per structure) |
 | `audits/` | Outputs of the validation experiments (V2 onwards) |
 | `handoff/` | Handoff to Shayan and Natalia: status, figure-source status table, limitations, proposed manuscript and SI text |
 
@@ -54,6 +55,8 @@ python reproduce/figures/run_figures.py --allow-font-fallback
 | `tests/test_path_rules.py` | Root-relative and corrected file-classification rules do not depend on the install folder |
 | `tests/test_corrected_runner.py` | The corrected runner changes the live rules in memory and leaves `src/` unchanged |
 | `tests/test_input_layout.py` | Layout document is current; unknown names, extra folder levels and misleading names behave as documented |
+| `tests/test_sg1_trace.py` | S(g1) trace recovers a known definition and direction and counts zero uptakes on synthetic paired files |
+| `tests/test_acquisition_file.py` | `docs/ACQUISITION.yaml` is current, covers all 509 inputs and parses as YAML |
 | `tests/test_tie_check.py` | Tie-check wrappers return the frozen metric values and bound the tie range; root-invariance audit passes |
 
 ## Handoff rule

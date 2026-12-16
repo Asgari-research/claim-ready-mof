@@ -38,7 +38,7 @@ pip install -r requirements-dev.txt   # Python 3.11, pinned historical versions 
 python -m pytest
 ```
 
-Revision work for the Digital Discovery major revision lives in `revision/` (see `revision/README.md`). Input folder layout and naming conventions: `docs/INPUT_LAYOUT.md`. The historical `src/` code and canonical `figures/` stay frozen; tests check their hashes.
+Revision work for the Digital Discovery major revision lives in `revision/` (see `revision/README.md`). Input folder layout and naming conventions: `docs/INPUT_LAYOUT.md`. Sources, versions, checksums and manual steps for every input: `docs/ACQUISITION.yaml`. The historical `src/` code and canonical `figures/` stay frozen; tests check their hashes.
 
 The raw input folder can be rebuilt from public sources with `tools/fetch_historical_inputs.py`, and a rerun can be compared with the archived figure tables with `tools/compare_reproducibility.py`. Results of the November 2026 reruns are in `revision/reproducibility/README.md`.
 
