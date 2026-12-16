@@ -24,7 +24,7 @@ def write_task(base: Path, task: str, ga: str, gb: str, n: int, rng, zero_first:
             sa = (qa / qb) / (p0 / p1)
             sb = np.nan if qa == 0 else (qb / qa) / (p1 / p0)
             common = {"filename": f"m{i}", "T/K": 298.0, "p(g0)": p0, "p(g1)": p1}
-            rows_a.append({**common, "p/bar": p0, "f/bar": p0 * 0.999, "mmol/g": qa, "molc/uc": qa * 2, "S(g1)": float(f"{sa:.4g}"), "S(g1)_err": 0.1})
+            rows_a.append({**common, "p/bar": p0, "f/bar": p0 * 0.999, "mmol/g": qa, "molc/uc": qa * 2, "S(g1)": float(f"{sa:.4g}"), "S(g1)_err": 0.01 * sa + 0.1})
             rows_b.append({**common, "p/bar": p1, "f/bar": p1 * 0.999, "mmol/g": qb, "molc/uc": qb * 2, "S(g1)": sb if np.isnan(sb) else float(f"{sb:.4g}"), "S(g1)_err": 0.1})
     pd.DataFrame(rows_a).to_csv(base / f"{task}_{ga}.csv", index=False)
     pd.DataFrame(rows_b).to_csv(base / f"{task}_{gb}.csv", index=False)
@@ -49,6 +49,9 @@ def test_definition_direction_and_reciprocal(data_root, tmp_path):
     assert (p["a_own_over_other_within_0.01"] == p["a_own_over_other_testable"]).all()
     assert (p["b_own_over_other_within_0.01"] == p["b_own_over_other_testable"]).all()
     assert (p["a_other_over_own_within_0.01"] < p["a_other_over_own_testable"]).all()
+    assert (p["a_own_over_other_within_2err"] == p["a_own_over_other_err_testable"]).all()
+    report = (tmp_path / "out" / "SG1_TRACE.md").read_text()
+    assert "Within 2 x S(g1)_err" in report and "| zero | positive | zero | missing |" in report
 
 
 def test_zero_uptake_cases_and_roles(data_root, tmp_path):

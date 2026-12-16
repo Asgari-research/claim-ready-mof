@@ -164,6 +164,11 @@ def pair(task, a_gas, b_gas, a, b):
                 for t in TOLS:
                     r[f"{name}_within_{t:g}"] = int(within(obs[ok], calc[ok], t).sum())
                 r.update(rel_quantiles(obs[ok], calc[ok], name))
+                err = g["S(g1)_err_a" if name.startswith("a_") else "S(g1)_err_b"] if "S(g1)_err_a" in g else None
+                if err is not None:
+                    ok_e = ok & err.notna()
+                    r[f"{name}_err_testable"] = int(ok_e.sum())
+                    r[f"{name}_within_2err"] = int(((obs[ok_e] - calc[ok_e]).abs() <= 2 * err[ok_e]).sum())
             if "f/bar_a" in g and "f/bar_b" in g:
                 fa, fb = g["f/bar_a"], g["f/bar_b"]
                 calc = (qa / qb) / (fa / fb)
@@ -191,7 +196,7 @@ def share(n, d):
     return f"{n:,} of {d:,} ({100 * n / d:.2f} %)" if d else "none testable"
 
 
-def write_report(out: Path, files, pairs, merges, kept) -> None:
+def write_report(out: Path, files, pairs, merges, kept, undefined) -> None:
     md = ["# R2.6: S(g1) traced from the paired ARC-MOF source rows", "",
           "Written by `revision/scripts/v3_sg1_trace.py`. Counts only; no source rows are stored.", "",
           "Pairs are matched on structure name, temperature, `p(g0)` and `p(g1)`. `q` is the uptake in mmol/g of",
@@ -220,9 +225,23 @@ def write_report(out: Path, files, pairs, merges, kept) -> None:
            "each file's own pressure equals. Column 4 tests S(g1) of file a as",
            "selectivity of a over b; column 5 as selectivity of b over a; column 6 S(g1) of file b as selectivity of b over a.",
            "Other tolerances and the quantiles of the relative differences are in `sg1_pairs.csv`.", "",
-           "## Zero and undefined values", "",
-           "Combinations of zero or missing uptakes and zero, missing or infinite S(g1) are counted in",
-           "`sg1_undefined.csv` (rows where everything is positive and finite are left out).", "",
+           "## Agreement within the reported uncertainty", "",
+           "Share of rows where S(g1) of file a differs from `(q_a/q_b)/(p_a/p_b)` by at most twice its reported",
+           "uncertainty `S(g1)_err` (rows with a reported uncertainty only):", "",
+           "| Task | Condition p(g0) / p(g1) bar | Within 2 x S(g1)_err | Within 5 % |", "|---|---|---|---|"]
+    for _, r in pairs.iterrows():
+        if "a_own_over_other_err_testable" in r:
+            md.append(f"| {r['task']} ({r['gas_a']}/{r['gas_b']}) | {r['p(g0)']:g} / {r['p(g1)']:g} | "
+                      f"{share(int(r['a_own_over_other_within_2err']), int(r['a_own_over_other_err_testable']))} | "
+                      f"{share(int(r['a_own_over_other_within_0.05']), int(r['a_own_over_other_testable']))} |")
+    md += ["", "## Zero and undefined values", "",
+           "How S(g1) is recorded when an uptake is zero (all tasks and conditions together):", "",
+           "| Uptake a | Uptake b | S(g1) in file a | S(g1) in file b | Rows |", "|---|---|---|---|---:|"]
+    if len(undefined):
+        u = undefined.groupby(["uptake_a", "uptake_b", "S_a", "S_b"])["rows"].sum().reset_index()
+        for _, r in u.iterrows():
+            md.append(f"| {r['uptake_a']} | {r['uptake_b']} | {r['S_a']} | {r['S_b']} | {int(r['rows']):,} |")
+    md += ["", "Per task and condition: `sg1_undefined.csv` (rows where everything is positive and finite are left out).", "",
            "## First row per structure", "",
            "The historical join keeps the first row of each structure. Number of structures whose first row has each",
            "condition:", "", "| Task | Gas | Scope | p(g0) / p(g1) bar | Structures | Of |", "|---|---|---|---|---:|---:|"]
@@ -256,9 +275,10 @@ def run(data_root: Path, out: Path) -> dict:
     pd.DataFrame(files).to_csv(out / "sg1_files.csv", index=False)
     pd.concat(conds, ignore_index=True).to_csv(out / "sg1_conditions.csv", index=False)
     pairs_df.to_csv(out / "sg1_pairs.csv", index=False)
-    pd.concat(unds, ignore_index=True).to_csv(out / "sg1_undefined.csv", index=False)
+    und_df = pd.concat(unds, ignore_index=True)
+    und_df.to_csv(out / "sg1_undefined.csv", index=False)
     kept_df.to_csv(out / "sg1_first_row_kept.csv", index=False)
-    write_report(out, files, pairs_df, merges, kept_df)
+    write_report(out, files, pairs_df, merges, kept_df, und_df)
     return {"files": len(files), "pairs": pairs_df, "merges": merges}
 
 

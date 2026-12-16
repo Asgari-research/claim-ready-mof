@@ -46,10 +46,34 @@ each file's own pressure equals. Column 4 tests S(g1) of file a as
 selectivity of a over b; column 5 as selectivity of b over a; column 6 S(g1) of file b as selectivity of b over a.
 Other tolerances and the quantiles of the relative differences are in `sg1_pairs.csv`.
 
+## Agreement within the reported uncertainty
+
+Share of rows where S(g1) of file a differs from `(q_a/q_b)/(p_a/p_b)` by at most twice its reported
+uncertainty `S(g1)_err` (rows with a reported uncertainty only):
+
+| Task | Condition p(g0) / p(g1) bar | Within 2 x S(g1)_err | Within 5 % |
+|---|---|---|---|
+| post_comb_vsa (CO2/N2) | 0.015 / 0.075 | 277,605 of 277,634 (99.99 %) | 7,051 of 279,385 (2.52 %) |
+| post_comb_vsa (CO2/N2) | 0.15 / 0.75 | 257,628 of 257,670 (99.98 %) | 80,726 of 279,457 (28.89 %) |
+| pre_comb_4040 (CO2/H2) | 0.4 / 0.6 | 248,259 of 248,404 (99.94 %) | 113,686 of 279,435 (40.68 %) |
+| pre_comb_4040 (CO2/H2) | 16 / 24 | 278,603 of 278,610 (100.00 %) | 276,788 of 279,377 (99.07 %) |
+| landfill (CO2/CH4) | 0.26 / 0.01 | 268,183 of 268,328 (99.95 %) | 35,204 of 279,152 (12.61 %) |
+| landfill (CO2/CH4) | 3.2 / 4.4 | 234,193 of 234,221 (99.99 %) | 271,696 of 279,388 (97.25 %) |
+| methane_purification (CO2/CH4) | 0.1 / 0.9 | 240,583 of 240,636 (99.98 %) | 122,332 of 279,328 (43.80 %) |
+| methane_purification (CO2/CH4) | 1 / 9 | 257,728 of 257,756 (99.99 %) | 278,052 of 279,387 (99.52 %) |
+
 ## Zero and undefined values
 
-Combinations of zero or missing uptakes and zero, missing or infinite S(g1) are counted in
-`sg1_undefined.csv` (rows where everything is positive and finite are left out).
+How S(g1) is recorded when an uptake is zero (all tasks and conditions together):
+
+| Uptake a | Uptake b | S(g1) in file a | S(g1) in file b | Rows |
+|---|---|---|---|---:|
+| positive | zero | positive | positive | 2 |
+| positive | zero | zero | missing | 440 |
+| zero | positive | zero | missing | 686 |
+| zero | zero | zero | missing | 717 |
+
+Per task and condition: `sg1_undefined.csv` (rows where everything is positive and finite are left out).
 
 ## First row per structure
 
