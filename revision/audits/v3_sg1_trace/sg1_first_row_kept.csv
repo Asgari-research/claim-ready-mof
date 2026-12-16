@@ -1,0 +1,19 @@
+task,gas,scope,p(g0),p(g1),structures,structures_in_scope
+post_comb_vsa,CO2,"first 120,000 rows",0.015,0.075,60000,60000
+post_comb_vsa,CO2,whole file,0.015,0.075,279610,279610
+post_comb_vsa,N2,"first 120,000 rows",0.015,0.075,60000,60000
+post_comb_vsa,N2,whole file,0.015,0.075,279610,279610
+pre_comb_4040,CO2,"first 120,000 rows",0.4,0.6,60013,60013
+pre_comb_4040,CO2,whole file,0.4,0.6,279610,279610
+pre_comb_4040,H2,"first 120,000 rows",0.4,0.6,60013,60013
+pre_comb_4040,H2,whole file,0.4,0.6,279610,279610
+landfill,CO2,"first 120,000 rows",0.26,0.01,60000,60000
+landfill,CO2,whole file,0.26,0.01,279610,279610
+landfill,CH4,"first 120,000 rows",0.26,0.01,60000,60000
+landfill,CH4,whole file,0.26,0.01,279610,279610
+methane_purification,CO2,"first 120,000 rows",0.1,0.9,60000,60000
+methane_purification,CO2,whole file,0.1,0.9,279609,279610
+methane_purification,CO2,whole file,1.0,9.0,1,279610
+methane_purification,CH4,"first 120,000 rows",0.1,0.9,60000,60000
+methane_purification,CH4,whole file,0.1,0.9,279609,279610
+methane_purification,CH4,whole file,1.0,9.0,1,279610
