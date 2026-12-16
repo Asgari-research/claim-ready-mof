@@ -21,6 +21,7 @@ Work for the major revision lives here. The historical baseline is **frozen**:
 | `scripts/v2_root_invariance.py` | R3.4: classification of every input file under several install roots, per rule variant |
 | `scripts/v2_trust_reconciliation.py` | R1.2: reconciles the file-level V2 audit with the row-level chemistry-trust table |
 | `scripts/tie_check_runner.py` | Runs the frozen pipeline and records how tied predictions affect top-k recovery and NDCG, without changing any output |
+| `scripts/input_layout_doc.py` | R3.4: writes `docs/INPUT_LAYOUT.md` (folder layout, labels, rules, names to avoid) from the inputs and the rules; `--check` tests it is current |
 | `scripts/tie_check_report.py` | Compares the S6 values that differ from the archive with the range that tied predictions allow |
 | `audits/` | Outputs of the validation experiments (V2 onwards) |
 | `handoff/` | Handoff to Shayan and Natalia: status, figure-source status table, limitations, proposed manuscript and SI text |
@@ -52,6 +53,7 @@ python reproduce/figures/run_figures.py --allow-font-fallback
 | `tests/test_build_data_manifest.py` | Data manifest: per-file and per-source rows, unresolved files |
 | `tests/test_path_rules.py` | Root-relative and corrected file-classification rules do not depend on the install folder |
 | `tests/test_corrected_runner.py` | The corrected runner changes the live rules in memory and leaves `src/` unchanged |
+| `tests/test_input_layout.py` | Layout document is current; unknown names, extra folder levels and misleading names behave as documented |
 | `tests/test_tie_check.py` | Tie-check wrappers return the frozen metric values and bound the tie range; root-invariance audit passes |
 
 ## Handoff rule
