@@ -28,6 +28,8 @@ def test_report_counts_tables_and_identifiers(tmp_path):
     make_run(tmp_path / "ref", 3, 1.0)
     make_run(tmp_path / "new", 4, 1.5)
     (tmp_path / "ref" / "tables" / "ml_only.csv").write_text("a,b\n1,2\n")
+    (tmp_path / "ref" / "tables" / "empty.csv").write_text("")
+    (tmp_path / "new" / "tables" / "empty.csv").write_text("\n")
     make_sheets(tmp_path / "s601", ["AAA", "BBB", "CCC"])
     make_sheets(tmp_path / "snow", ["AAA", "BBB", "DDD", "EEE"])
     out = tmp_path / "out"
@@ -37,6 +39,7 @@ def test_report_counts_tables_and_identifiers(tmp_path):
     assert t.loc["tables/same.csv", "status"] == "IDENTICAL"
     assert t.loc["source_data/changed.csv", "status"] == "DIFFERENT"
     assert t.loc["tables/ml_only.csv", "status"] == "ONLY_IN_REFERENCE"
+    assert t.loc["tables/empty.csv", "status"] == "EMPTY_IN_BOTH"
     s = pd.read_csv(out / "sheets.csv")
     assert (s.ids_shared == 2).all() and (s.ids_only_6_01 == 1).all() and (s.ids_only_current == 2).all()
     text = (out / "CSD_RELEASE_COMPARISON.md").read_text()

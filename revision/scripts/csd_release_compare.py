@@ -90,6 +90,11 @@ def compare_tables(ref: Path, new: Path) -> pd.DataFrame:
         if rel not in a:
             rows.append({"table": rel, "status": "ONLY_IN_NEW"})
             continue
+        empty = [p.stat().st_size <= 1 or not p.read_text(errors="ignore").strip() for p in (a[rel], b[rel])]
+        if any(empty):
+            status = "EMPTY_IN_BOTH" if all(empty) else ("EMPTY_IN_REFERENCE" if empty[0] else "EMPTY_IN_NEW")
+            rows.append({"table": rel, "status": status})
+            continue
         try:
             res, _ = cmp.compare_table(Path(rel).stem, cmp.load(a[rel]), cmp.load(b[rel]))
         except Exception as e:
@@ -120,7 +125,7 @@ def report(out: Path, sheets: pd.DataFrame, tables: pd.DataFrame, ref_label: str
     md += ["", "## Tables", "", "| Status | Tables |", "|---|---:|"]
     for s, n in tables["status"].value_counts().items():
         md.append(f"| {s} | {n} |")
-    changed = tables[~tables["status"].isin(["IDENTICAL", "IDENTICAL (no numeric columns)"])]
+    changed = tables[~tables["status"].isin(["IDENTICAL", "IDENTICAL (no numeric columns)", "EMPTY_IN_BOTH"])]
     md += ["", "Tables that are not identical:", ""]
     if len(changed):
         md += ["| Table | Status | Rows ref -> new | Cells identical / compared | Largest relative difference |", "|---|---|---|---|---|"]

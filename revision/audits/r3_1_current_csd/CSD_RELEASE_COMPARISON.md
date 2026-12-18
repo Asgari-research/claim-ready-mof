@@ -22,7 +22,7 @@ file keeps its resource, role and ionic-context label. No CSD rows or identifier
 | DIFFERENT | 18 |
 | CLOSE | 7 |
 | IDENTICAL (no numeric columns) | 5 |
-| ERROR: EmptyDataError | 1 |
+| EMPTY_IN_BOTH | 1 |
 
 Tables that are not identical:
 
@@ -45,7 +45,6 @@ Tables that are not identical:
 | `tables/main/Main_Table_1_publication_resource_atlas_clean.csv` | DIFFERENT | 6 -> 6 | 64 / 66 | 0.0389 |
 | `tables/main/Main_Table_1_resource_atlas.csv` | DIFFERENT | 6 -> 6 | 64 / 66 | 0.0389 |
 | `tables/main/Main_Table_1_resource_profile_and_scores.csv` | DIFFERENT | 7 -> 7 | 94 / 98 | 0.0389 |
-| `tables/main/Main_Table_8_descriptor_family_comparison_joined_cases.csv` | ERROR: EmptyDataError |  |  |  |
 | `tables/si/SI_Table_S10_identifier_duplicates.csv` | DIFFERENT | 168 -> 168 | 1,489 / 1,512 | 0.193 |
 | `tables/si/SI_Table_S11_descriptor_family_profile.csv` | CLOSE | 8,107 -> 8,107 | 56,742 / 56,742 | 0 |
 | `tables/si/SI_Table_S1_complete_file_level_profile.csv` | CLOSE | 508 -> 508 | 16,235 / 16,256 | 0.193 |

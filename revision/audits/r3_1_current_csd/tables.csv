@@ -39,7 +39,7 @@ tables/main/Main_Table_1_resource_profile_and_scores.csv,DIFFERENT,7.0,7.0,keys:
 tables/main/Main_Table_2_metric_definitions.csv,IDENTICAL,5.0,5.0,keys:metric,5.0,0.0,0.0,15.0,15.0,15.0,0.0,,
 tables/main/Main_Table_3_benchmark_risk_matrix.csv,IDENTICAL,35.0,35.0,"keys:use_case,risk_issue",35.0,0.0,0.0,70.0,70.0,70.0,0.0,,
 tables/main/Main_Table_4_use_case_recommendation_cards.csv,IDENTICAL,5.0,5.0,keys:use_case,5.0,0.0,0.0,10.0,10.0,10.0,0.0,,
-tables/main/Main_Table_8_descriptor_family_comparison_joined_cases.csv,ERROR: EmptyDataError,,,,,,,,,,,,
+tables/main/Main_Table_8_descriptor_family_comparison_joined_cases.csv,EMPTY_IN_BOTH,,,,,,,,,,,,
 tables/main/Main_Table_9_headline_claims_and_caveats.csv,IDENTICAL,1.0,1.0,keys:figure_panel,1.0,0.0,0.0,4.0,4.0,4.0,0.0,,
 tables/si/SI_Table_S10_identifier_duplicates.csv,DIFFERENT,168.0,168.0,"keys:identifier_column,relative_path",168.0,0.0,0.0,1512.0,1489.0,1489.0,0.19306930693069307,,
 tables/si/SI_Table_S11_descriptor_family_profile.csv,CLOSE,8107.0,8107.0,"keys:file_path,relative_path,file_name,resource,resource_subtype,role,column_name,dtype,inferred_modality,is_numeric,is_identifier_candidate,is_target_candidate,is_group_candidate,is_descriptor_candidate,constant_nonmissing,all_missing,contains_nested_values,target_task,target_gas,target_property,target_unit,target_role,target_basis,target_method,process_metric_type,example_or_quantiles",8106.0,1.0,1.0,56742.0,56742.0,56742.0,0.0,,
