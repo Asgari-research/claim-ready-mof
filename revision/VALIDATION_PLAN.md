@@ -40,7 +40,7 @@ parallel once V0 is agreed. V7 combines the accepted fixes into the revised resu
 | V2 | Done (file and table level) | 163 files change ionic context; all 19 chemistry tables identical; chemical check to agree (`audits/`) |
 | V3 to V6 | Not started | Need the definitions listed in `handoff/README.md` |
 | V7 | Not started | Follows V3 to V6 |
-| V8 | Done | Deterministic; thread count has no effect; 43 S6 values remain, tie-order hypothesis to test |
+| V8 | Done | Deterministic; thread count has no effect; all 43 remaining S6 values lie within the tie-order range (`audits/s6_tie_check`) |
 
 V8 found no run-to-run spread, so the tolerance for calling a V2 to V7 change real is exact agreement
 with the reference run on the same platform.

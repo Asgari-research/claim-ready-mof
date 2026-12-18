@@ -19,7 +19,7 @@ results below: `97b864c` (rerun 4), `21ed9c8` (V2 sensitivity), `9417d8e` (V8). 
 
 ## Validation outputs
 
-- **Inputs.** 508 of the 509 historical inputs rebuilt and matched by size and SHA-256 (`docs/DATA_MANIFEST.md`), including the four CSD 6.01 sheets obtained from the authors. The private archive inventory `PROJECT_DATA_ARCHIVE_STRUCTURE_AND_CONTENTS.txt` is the only missing input.
+- **Inputs.** 508 of the 509 historical inputs rebuilt and matched to the historical file sizes (`docs/DATA_MANIFEST.md`), including the four CSD 6.01 sheets obtained from the authors. The historical run recorded sizes only, so byte identity with the original files cannot be shown; the SHA-256 values in the manifest are of the rebuilt files and fix them for future reruns. The private archive inventory `PROJECT_DATA_ARCHIVE_STRUCTURE_AND_CONTENTS.txt` is the only missing input.
 - **Rerun 4 against the archive** (30 figure-source tables): 23 IDENTICAL, 2 CLOSE, 2 DIFFERENT, 3 BLOCKED. Of the 27 tables compared, 25 are compared row by row on key columns and 2 (Figure 5d and SI Table S15) through column summaries, because they have no unique key. `figure_source_status.csv` lists every table, its archived source file, the comparison level and the result of each run.
 - **Attribution of every remaining difference.**
   - SI Table S1: only the inventory file row is missing.
@@ -33,14 +33,14 @@ results below: `97b864c` (rerun 4), `21ed9c8` (V2 sensitivity), `9417d8e` (V8). 
 
 The figure-source tables behind the published figures are in `reproduce/figures/data/main` and `reproduce/figures/data/si`. Rerun 4, V8 and the V2 corrected-rule run reproduce them as listed in `figure_source_status.csv`, so no figure-source table needs replacing at this stage. Revised figure-source data will come from V7, once V3 to V6 are agreed and run. The rerun outputs themselves stay on the workstation because they contain derived CSD data (CC BY-NC-SA 4.0).
 
-## Manuscript and response drafts
+## Manuscript drafts
 
-`manuscript_drafts/` holds proposed text for the revision. It is written against the current results only and should be checked against the exact reviewer wording and the V7 manuscript before it is merged. See `manuscript_drafts/README.md`.
+`manuscript_drafts/` holds proposed manuscript and SI text for the revision. Responses to reviewers are drafted in the team's private response document, not in this repository. It is written against the current results only and should be checked against the exact reviewer wording and the V7 manuscript before it is merged. See `manuscript_drafts/README.md`.
 
 ## Outstanding checks and limitations
 
 1. **Inventory file.** Needed to close S0, S0b, S0c, the S1 row and Figure 4c.
-2. **43 S6 values.** All are HistGradientBoosting ranking metrics (NDCG 25, top-10 % recovery 14, top-5 % recovery 4), 41 on random splits and 2 on descriptor-grouped splits, all on ARC-MOF adsorption tasks. Median relative difference 0.36 %, maximum 22 %. RMSE, MAE, R² and Spearman agree exactly. The archive and the reruns use the same numpy, pandas, scikit-learn and scipy versions, so a package difference is ruled out, and V8 rules out thread count. The likely cause is tie order: `topk()` and `ndcg()` select the top k with `np.argsort`, whose order among equal values is not fixed, and HistGradientBoosting gives many structures identical predictions. This is a hypothesis until a tie-sensitivity check confirms it (planned; it also informs V4).
+2. **43 S6 values.** All are HistGradientBoosting ranking metrics (NDCG 25, top-10 % recovery 14, top-5 % recovery 4), 41 on random splits and 2 on descriptor-grouped splits, all on ARC-MOF adsorption tasks. Median relative difference 0.36 %, maximum 22 %. RMSE, MAE, R² and Spearman agree exactly. The archive and the reruns use the same numpy, pandas, scikit-learn and scipy versions, so a package difference is ruled out, and V8 rules out thread count. `topk()` and `ndcg()` select the top k with `np.argsort`, whose order among equal values is not fixed, and HistGradientBoosting gives many structures identical predictions. The tie check (`revision/audits/s6_tie_check`) recorded every tie at the cut-off in a full rerun: all 43 archived values lie within the range allowed by tied predictions or targets, so tie order fully accounts for them. Ties at the cut-off affect 75.8 % of HistGradientBoosting ranking-metric evaluations (dummy 100 %, random forest 29.1 %, extra trees 19.9 %, ridge 19.5 %), which informs the tie-safe metrics in V4.
 3. **V2 reconciliation.** The file audit flags 163 files, but only CSD-derived and CoRE MOF 2024 rows change in the chemistry-trust table. The likely reason is that the other flagged files do not enter the chemistry-trust stage; a row-level join will confirm it.
 4. **Chemical validation of V2.** The audit shows which labels the path rules change. Whether the corrected labels are chemically right needs the independent stratified check that Natalia and Shayan offered to design.
 5. **Scope of V2.** The ML stages were skipped in the V2 run, so the V2 effect on Figures 5 and 6 and on S6 has not been run. V7 will include it.

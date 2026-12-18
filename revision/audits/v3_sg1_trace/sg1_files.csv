@@ -1,0 +1,9 @@
+task,gas,file,rows,structures,rows_per_structure,conditions,gas_is,duplicate_keys,S_positive,S_zero,S_missing,S_infinite,S_negative,uptake_zero,uptake_missing
+post_comb_vsa,CO2,post_comb_vsa_co2.csv,559220,279610,2: 279610,2,g0,0,558842,378,0,0,0,378,0
+post_comb_vsa,N2,post_comb_vsa_n2.csv,559220,279610,2: 279610,2,g1,0,558842,0,378,0,0,39,0
+pre_comb_4040,CO2,pre_comb_4040_co2.csv,559095,279610,1: 125; 2: 279485,2,g0,0,558812,283,0,0,0,283,0
+pre_comb_4040,H2,pre_comb_4040_h2.csv,559095,279610,1: 125; 2: 279485,2,g1,0,558812,0,283,0,0,44,0
+landfill,CO2,landfill_co2.csv,559220,279610,2: 279610,2,g0,0,558541,679,0,0,0,365,0
+landfill,CH4,landfill_ch4.csv,559220,279610,2: 279610,2,g1,0,558541,0,679,0,0,635,0
+methane_purification,CO2,methane_purification_co2.csv,559219,279610,1: 1; 2: 279609,2,g0,0,558716,503,0,0,0,377,0
+methane_purification,CH4,methane_purification_ch4.csv,559219,279610,1: 1; 2: 279609,2,g1,0,558716,0,503,0,0,441,0

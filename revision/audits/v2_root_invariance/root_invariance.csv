@@ -1,0 +1,49 @@
+variant,root,field,files,files_differing_from_neutral_root
+historical,/home/user/Documents/Professional/MOFML/Data,resource,509,0
+historical,/home/user/Documents/Professional/MOFML/Data,resource_subtype,509,0
+historical,/home/user/Documents/Professional/MOFML/Data,role,509,93
+historical,/home/user/Documents/Professional/MOFML/Data,ionic_context,509,335
+historical,/srv/ionic_salts/charged_frameworks,resource,509,0
+historical,/srv/ionic_salts/charged_frameworks,resource_subtype,509,2
+historical,/srv/ionic_salts/charged_frameworks,role,509,93
+historical,/srv/ionic_salts/charged_frameworks,ionic_context,509,335
+historical,/mnt/ncr_collection/adsorption_station,resource,509,0
+historical,/mnt/ncr_collection/adsorption_station,resource_subtype,509,0
+historical,/mnt/ncr_collection/adsorption_station,role,509,290
+historical,/mnt/ncr_collection/adsorption_station,ionic_context,509,335
+historical,C:\Users\Ionela\Salt Lake Station\MOF data,resource,509,0
+historical,C:\Users\Ionela\Salt Lake Station\MOF data,resource_subtype,509,2
+historical,C:\Users\Ionela\Salt Lake Station\MOF data,role,509,93
+historical,C:\Users\Ionela\Salt Lake Station\MOF data,ionic_context,509,335
+root_relative,/home/user/Documents/Professional/MOFML/Data,resource,509,0
+root_relative,/home/user/Documents/Professional/MOFML/Data,resource_subtype,509,0
+root_relative,/home/user/Documents/Professional/MOFML/Data,role,509,0
+root_relative,/home/user/Documents/Professional/MOFML/Data,ionic_context,509,0
+root_relative,/srv/ionic_salts/charged_frameworks,resource,509,0
+root_relative,/srv/ionic_salts/charged_frameworks,resource_subtype,509,0
+root_relative,/srv/ionic_salts/charged_frameworks,role,509,0
+root_relative,/srv/ionic_salts/charged_frameworks,ionic_context,509,0
+root_relative,/mnt/ncr_collection/adsorption_station,resource,509,0
+root_relative,/mnt/ncr_collection/adsorption_station,resource_subtype,509,0
+root_relative,/mnt/ncr_collection/adsorption_station,role,509,0
+root_relative,/mnt/ncr_collection/adsorption_station,ionic_context,509,0
+root_relative,C:\Users\Ionela\Salt Lake Station\MOF data,resource,509,0
+root_relative,C:\Users\Ionela\Salt Lake Station\MOF data,resource_subtype,509,0
+root_relative,C:\Users\Ionela\Salt Lake Station\MOF data,role,509,0
+root_relative,C:\Users\Ionela\Salt Lake Station\MOF data,ionic_context,509,0
+corrected,/home/user/Documents/Professional/MOFML/Data,resource,509,0
+corrected,/home/user/Documents/Professional/MOFML/Data,resource_subtype,509,0
+corrected,/home/user/Documents/Professional/MOFML/Data,role,509,0
+corrected,/home/user/Documents/Professional/MOFML/Data,ionic_context,509,0
+corrected,/srv/ionic_salts/charged_frameworks,resource,509,0
+corrected,/srv/ionic_salts/charged_frameworks,resource_subtype,509,0
+corrected,/srv/ionic_salts/charged_frameworks,role,509,0
+corrected,/srv/ionic_salts/charged_frameworks,ionic_context,509,0
+corrected,/mnt/ncr_collection/adsorption_station,resource,509,0
+corrected,/mnt/ncr_collection/adsorption_station,resource_subtype,509,0
+corrected,/mnt/ncr_collection/adsorption_station,role,509,0
+corrected,/mnt/ncr_collection/adsorption_station,ionic_context,509,0
+corrected,C:\Users\Ionela\Salt Lake Station\MOF data,resource,509,0
+corrected,C:\Users\Ionela\Salt Lake Station\MOF data,resource_subtype,509,0
+corrected,C:\Users\Ionela\Salt Lake Station\MOF data,role,509,0
+corrected,C:\Users\Ionela\Salt Lake Station\MOF data,ionic_context,509,0
