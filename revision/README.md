@@ -22,6 +22,8 @@ Work for the major revision lives here. The historical baseline is **frozen**:
 | `scripts/v2_trust_reconciliation.py` | R1.2: reconciles the file-level V2 audit with the row-level chemistry-trust table |
 | `scripts/tie_check_runner.py` | Runs the frozen pipeline and records how tied predictions affect top-k recovery and NDCG, without changing any output |
 | `scripts/input_layout_doc.py` | R3.4: writes `docs/INPUT_LAYOUT.md` (folder layout, labels, rules, names to avoid) from the inputs and the rules; `--check` tests it is current |
+| `scripts/chem_sampling_frame.py` | R1.2, R2.1: counts of the chemistry-trust table by resource, trust regime, charge status and metal class, with illustrative allocations, for the independent validation protocol |
+| `scripts/arc_holdout_metadata.py` | R1.5, R2.4: coverage and group sizes of the ARC-MOF topology, cluster and diversity labels and a candidate RAC-based metal label, for the holdout definitions |
 | `scripts/tie_check_report.py` | Compares the S6 values that differ from the archive with the range that tied predictions allow |
 | `scripts/csd_release_compare.py` | R3.1: compares the corrected workflow on the current public CSD MOF Collection sheets with the run on the 6.01 sheets (sheets and every output table; no CSD rows stored) |
 | `scripts/v3_sg1_trace.py` | R2.6: traces the ARC-MOF `S(g1)` column from the paired gas files (definition, direction, zero and undefined cases, condition of the first row per structure) |
@@ -59,6 +61,7 @@ python reproduce/figures/run_figures.py --allow-font-fallback
 | `tests/test_csd_release_compare.py` | Release comparison reports identical, changed and missing tables and identifier overlap without storing identifiers |
 | `tests/test_sg1_trace.py` | S(g1) trace recovers a known definition and direction and counts zero uptakes on synthetic paired files |
 | `tests/test_acquisition_file.py` | `docs/ACQUISITION.yaml` is current, covers all 509 inputs and parses as YAML |
+| `tests/test_holdout_and_frame.py` | Sampling-frame counts and allocations, holdout coverage, cluster and metal summaries on synthetic inputs, without identifiers in the outputs |
 | `tests/test_tie_check.py` | Tie-check wrappers return the frozen metric values and bound the tie range; root-invariance audit passes |
 
 ## Handoff rule

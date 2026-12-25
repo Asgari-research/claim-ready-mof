@@ -1,0 +1,50 @@
+resource,trust_regime_row,charge_balance_status,metal_class,rows,distinct_ids
+CSD-derived context,uncertain_unobservable,not_observable,not_observable,25285,24077
+CoRE MOF 2024,validated_not_observable,not_observable,alkali,3,1
+CoRE MOF 2024,validated_not_observable,not_observable,alkaline_earth,81,63
+CoRE MOF 2024,validated_not_observable,not_observable,lanthanide,204,171
+CoRE MOF 2024,validated_not_observable,not_observable,main_group,271,233
+CoRE MOF 2024,validated_not_observable,not_observable,not_observable,21896,20904
+CoRE MOF 2024,validated_not_observable,not_observable,transition_3d,4427,3625
+CoRE MOF 2024,validated_not_observable,not_observable,transition_4d,1226,983
+CoRE MOF 2024,validated_not_observable,not_observable,transition_5d,24,22
+MOSAEC-DB,flagged_or_inconsistent,nonzero_charge_uncertain,alkali,519,510
+MOSAEC-DB,flagged_or_inconsistent,nonzero_charge_uncertain,alkaline_earth,382,375
+MOSAEC-DB,flagged_or_inconsistent,nonzero_charge_uncertain,lanthanide,170,169
+MOSAEC-DB,flagged_or_inconsistent,nonzero_charge_uncertain,main_group,439,436
+MOSAEC-DB,flagged_or_inconsistent,nonzero_charge_uncertain,not_observable,1087,1060
+MOSAEC-DB,flagged_or_inconsistent,nonzero_charge_uncertain,transition_3d,7111,6964
+MOSAEC-DB,flagged_or_inconsistent,nonzero_charge_uncertain,transition_4d,3565,3532
+MOSAEC-DB,flagged_or_inconsistent,nonzero_charge_uncertain,transition_5d,282,281
+MOSAEC-DB,validated_not_observable,neutral_or_balanced,alkali,5384,2440
+MOSAEC-DB,validated_not_observable,neutral_or_balanced,alkaline_earth,4341,1922
+MOSAEC-DB,validated_not_observable,neutral_or_balanced,lanthanide,2786,1174
+MOSAEC-DB,validated_not_observable,neutral_or_balanced,main_group,2747,1271
+MOSAEC-DB,validated_not_observable,neutral_or_balanced,not_observable,14731,6229
+MOSAEC-DB,validated_not_observable,neutral_or_balanced,transition_3d,60019,26830
+MOSAEC-DB,validated_not_observable,neutral_or_balanced,transition_4d,19041,8532
+MOSAEC-DB,validated_not_observable,neutral_or_balanced,transition_5d,1411,656
+MOSAEC-DB,validated_not_observable,not_observable,alkali,5976,3670
+MOSAEC-DB,validated_not_observable,not_observable,alkaline_earth,2035,1517
+MOSAEC-DB,validated_not_observable,not_observable,lanthanide,780,602
+MOSAEC-DB,validated_not_observable,not_observable,main_group,4955,2701
+MOSAEC-DB,validated_not_observable,not_observable,not_observable,4856,3504
+MOSAEC-DB,validated_not_observable,not_observable,transition_3d,39550,23622
+MOSAEC-DB,validated_not_observable,not_observable,transition_4d,14272,8407
+MOSAEC-DB,validated_not_observable,not_observable,transition_5d,1737,939
+Other/unknown,uncertain_unobservable,not_observable,alkali,158,131
+Other/unknown,uncertain_unobservable,not_observable,alkaline_earth,234,186
+Other/unknown,uncertain_unobservable,not_observable,lanthanide,196,157
+Other/unknown,uncertain_unobservable,not_observable,main_group,210,168
+Other/unknown,uncertain_unobservable,not_observable,not_observable,749,595
+Other/unknown,uncertain_unobservable,not_observable,transition_3d,2953,2302
+Other/unknown,uncertain_unobservable,not_observable,transition_4d,792,597
+Other/unknown,uncertain_unobservable,not_observable,transition_5d,19,12
+QMOF,uncertain_observable,not_observable,alkali,877,106
+QMOF,uncertain_observable,not_observable,alkaline_earth,707,71
+QMOF,uncertain_observable,not_observable,lanthanide,181,23
+QMOF,uncertain_observable,not_observable,main_group,1658,1046
+QMOF,uncertain_observable,not_observable,transition_3d,10399,4315
+QMOF,uncertain_observable,not_observable,transition_4d,4339,1234
+QMOF,uncertain_observable,not_observable,transition_5d,509,52
+QMOF,uncertain_unobservable,not_observable,not_observable,1702,280

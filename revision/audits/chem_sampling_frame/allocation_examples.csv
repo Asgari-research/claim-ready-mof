@@ -1,0 +1,15 @@
+total,resource,trust_regime_row,frame_rows,proportional_n,capped_equal_n,capped_equal_weight
+150,CSD-derived context,uncertain_unobservable,25285,14,22,1149.32
+150,CoRE MOF 2024,validated_not_observable,28132,15,22,1278.73
+150,MOSAEC-DB,flagged_or_inconsistent,13555,7,22,616.14
+150,MOSAEC-DB,validated_not_observable,184621,100,21,8791.48
+150,Other/unknown,uncertain_unobservable,5311,3,21,252.9
+150,QMOF,uncertain_observable,18670,10,21,889.05
+150,QMOF,uncertain_unobservable,1702,1,21,81.05
+300,CSD-derived context,uncertain_unobservable,25285,27,43,588.02
+300,CoRE MOF 2024,validated_not_observable,28132,30,43,654.23
+300,MOSAEC-DB,flagged_or_inconsistent,13555,15,43,315.23
+300,MOSAEC-DB,validated_not_observable,184621,200,43,4293.51
+300,Other/unknown,uncertain_unobservable,5311,6,43,123.51
+300,QMOF,uncertain_observable,18670,20,43,434.19
+300,QMOF,uncertain_unobservable,1702,2,42,40.52
