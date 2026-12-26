@@ -1,0 +1,9 @@
+file,label,missing,groups,largest_group,median_group,groups_size_1,groups_size_2-4,groups_size_5-9,groups_size_10-49,groups_size_50-499,groups_size_500+,agree,disagree,negative_ids,negative_ids_distinct,zero_or_negative,non_integer_root
+topology,Crystalnet,0.0,463.0,99242.0,6.0,69.0,125.0,90.0,133.0,31.0,15.0,,,,,,
+topology,likely topology,0.0,494.0,100482.0,6.0,77.0,136.0,96.0,139.0,29.0,17.0,,,,,,
+topology,Crystalnet == likely topology,,,,,,,,,,,250166.0,14059.0,,,,
+geo_clusters,cluster_id,0.0,127353.0,169.0,3.0,0.0,110884.0,14991.0,986.0,492.0,0.0,,,86584.0,86584.0,,
+flig_clusters,cluster_id,0.0,127914.0,1075.0,2.0,0.0,117306.0,9443.0,863.0,289.0,13.0,,,50158.0,50158.0,,
+mc_clusters,cluster_id,0.0,3779.0,69639.0,3.0,0.0,2398.0,575.0,544.0,194.0,68.0,,,1226.0,1226.0,,
+func_clusters,cluster_id,0.0,48107.0,6919.0,3.0,0.0,34444.0,8340.0,4476.0,791.0,56.0,,,14816.0,14816.0,,
+racs mc-Z-0-all,candidate metal (sqrt integer),0.0,52.0,176871.0,95.0,3.0,1.0,7.0,12.0,16.0,13.0,,,,,0.0,14899.0

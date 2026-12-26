@@ -1,0 +1,6 @@
+model,calls,tie_sensitive,share
+dummy,2800,2800,1.0
+extratrees,2800,558,0.1992857142857143
+hgb,2000,1515,0.7575
+randomforest,1600,465,0.290625
+ridge,2800,545,0.19464285714285715

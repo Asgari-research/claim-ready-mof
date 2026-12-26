@@ -1,0 +1,31 @@
+file,label,value,structures
+topology,Crystalnet,pcu,99242
+topology,Crystalnet,fsc,45509
+topology,Crystalnet,nbo,44109
+topology,Crystalnet,pts,37214
+topology,Crystalnet,rna,14764
+topology,Crystalnet,dia,3868
+topology,Crystalnet,tfzd,2980
+topology,Crystalnet,sqc,1820
+topology,Crystalnet,cds,1616
+topology,Crystalnet,lvt,1348
+topology,Crystalnet,tbo,814
+topology,Crystalnet,sta,786
+topology,Crystalnet,nou,753
+topology,Crystalnet,stw,527
+topology,Crystalnet,hxg,509
+topology,likely topology,pcu,100482
+topology,likely topology,fsc,45494
+topology,likely topology,nbo,43087
+topology,likely topology,pts,37193
+topology,likely topology,sra,10629
+topology,likely topology,rna,4206
+topology,likely topology,dia,3859
+topology,likely topology,tfzd,2980
+topology,likely topology,cds,1615
+topology,likely topology,lvt,1330
+topology,likely topology,sqc,873
+topology,likely topology,tbo,813
+topology,likely topology,bcu,807
+topology,likely topology,sta,786
+topology,likely topology,nou,753

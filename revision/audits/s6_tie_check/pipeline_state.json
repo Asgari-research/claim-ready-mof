@@ -1,0 +1,194 @@
+{
+  "created": "2026-12-14T17:25:53",
+  "completed_steps": {
+    "profile_inputs": {
+      "status": "ok",
+      "seconds": 2540.860587835312,
+      "finished": "2026-12-14T18:08:14",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/profiles/file_level_profile.csv",
+        "<run-folder>/rerun_20261214_tiecheck/profiles/column_level_profile.csv",
+        "<run-folder>/rerun_20261214_tiecheck/profiles/target_column_context_catalog.csv"
+      ]
+    },
+    "normalize_targets": {
+      "status": "ok",
+      "seconds": 774.8797879219055,
+      "finished": "2026-12-14T18:21:08",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/processed/normalized_target_catalog.csv",
+        "<run-folder>/rerun_20261214_tiecheck/processed/canonical_mof_index.csv",
+        "<run-folder>/rerun_20261214_tiecheck/processed/normalized_target_context_catalog.csv"
+      ]
+    },
+    "identifier_join_audit": {
+      "status": "ok",
+      "seconds": 737.2844252586365,
+      "finished": "2026-12-14T18:33:26",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/processed/identifier_candidate_summary.csv",
+        "<run-folder>/rerun_20261214_tiecheck/processed/join_accounting.csv"
+      ]
+    },
+    "chemistry_trust": {
+      "status": "ok",
+      "seconds": 624.6868422031403,
+      "finished": "2026-12-14T18:43:50",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/processed/trust_flags.csv",
+        "<run-folder>/rerun_20261214_tiecheck/processed/representative_rule_cards.csv",
+        "<run-folder>/rerun_20261214_tiecheck/processed/trust_regime_summary.csv"
+      ]
+    },
+    "resource_scores": {
+      "status": "ok",
+      "seconds": 6.264760494232178,
+      "finished": "2026-12-14T18:43:57",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/processed/resource_scores.csv",
+        "<run-folder>/rerun_20261214_tiecheck/processed/benchmark_risk_matrix.csv"
+      ]
+    },
+    "descriptor_joined_ml": {
+      "status": "ok",
+      "seconds": 95026.69777989388,
+      "finished": "2026-12-15T21:07:43",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/processed/descriptor_target_join_diagnostics.csv",
+        "<run-folder>/rerun_20261214_tiecheck/processed/descriptor_joined_ml_metrics_summary.csv"
+      ]
+    },
+    "ml_stress_test": {
+      "status": "ok",
+      "seconds": 27692.538908958435,
+      "finished": "2026-12-16T04:49:16",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/processed/ml_metrics_summary.csv",
+        "<run-folder>/rerun_20261214_tiecheck/processed/ranking_stability.csv"
+      ]
+    },
+    "make_tables": {
+      "status": "ok",
+      "seconds": 187.5549831390381,
+      "finished": "2026-12-16T04:52:23",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/tables/main/Main_Table_1_resource_atlas.csv",
+        "<run-folder>/rerun_20261214_tiecheck/source_data/final_source_data_map.csv",
+        "<run-folder>/rerun_20261214_tiecheck/source_data/publication_figure_style_sheet.csv"
+      ]
+    },
+    "make_figures": {
+      "status": "ok",
+      "seconds": 115.62022662162781,
+      "finished": "2026-12-16T04:54:19",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/figures/main/Figure_1_claim_readiness_framework.pdf",
+        "<run-folder>/rerun_20261214_tiecheck/figures/main/Figure_5_ml_stress_test.pdf",
+        "<run-folder>/rerun_20261214_tiecheck/figures/main/Figure_6_decision_framework.pdf"
+      ]
+    },
+    "write_reports": {
+      "status": "ok",
+      "seconds": 8.04135537147522,
+      "finished": "2026-12-16T04:54:27",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/reports/analysis_report.md",
+        "<run-folder>/rerun_20261214_tiecheck/reports/final_publication_wrapup_report.md",
+        "<run-folder>/rerun_20261214_tiecheck/logs/run_environment.json"
+      ]
+    },
+    "journal_submission": {
+      "status": "ok",
+      "seconds": 5.539296627044678,
+      "finished": "2026-12-16T04:54:33",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/journal_submission/README_JOURNAL_SUBMISSION.md",
+        "<run-folder>/rerun_20261214_tiecheck/journal_submission/journal_submission_compact_report.zip"
+      ]
+    },
+    "github_audit": {
+      "status": "ok",
+      "seconds": 14.772112369537354,
+      "finished": "2026-12-16T04:54:47",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": [
+        "<run-folder>/rerun_20261214_tiecheck/github_audit/README_GITHUB_DATA_MANUAL.md",
+        "<run-folder>/rerun_20261214_tiecheck/github_audit/github_preparation_compact_report.zip"
+      ]
+    },
+    "zip_package": {
+      "status": "ok",
+      "seconds": 0.11208796501159668,
+      "finished": "2026-12-16T04:54:48",
+      "signature": "83e512d7ad2ab67b",
+      "outputs": []
+    }
+  },
+  "config": {
+    "data_root": "~/crmof_data",
+    "out_dir": "<run-folder>/rerun_20261214_tiecheck",
+    "inventory_report": null,
+    "save_mode": "balanced",
+    "ram_mode": "light",
+    "comprehensive_level": "thorough",
+    "n_jobs": 1,
+    "random_seed": 42,
+    "force": true,
+    "resume": true,
+    "profile_only": false,
+    "skip_ml": false,
+    "target_column": null,
+    "id_column": null,
+    "max_files": null,
+    "file_pattern": null,
+    "skip_row_count": false,
+    "no_zip": true,
+    "save": {
+      "csv": true,
+      "pkl": true,
+      "parquet": true,
+      "xlsx": true,
+      "pdf": true,
+      "png": true,
+      "svg": true,
+      "models": false,
+      "zip": true
+    },
+    "ram": {
+      "profile_nrows": 50000,
+      "max_loaded_rows": 120000,
+      "max_model_rows": 60000,
+      "max_features": 500,
+      "full_mb": 150,
+      "count_large": true
+    },
+    "level": {
+      "repeats": 10,
+      "models": [
+        "dummy",
+        "ridge",
+        "hgb",
+        "randomforest",
+        "extratrees"
+      ],
+      "splits": [
+        "random",
+        "grouped"
+      ],
+      "sensitivity": 300,
+      "targets": 5,
+      "cards": 40
+    }
+  }
+}

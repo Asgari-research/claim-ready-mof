@@ -1,0 +1,9 @@
+{
+  "wrapped": [
+    "topk",
+    "ndcg"
+  ],
+  "returns": "frozen values unchanged",
+  "random_tie_orders": 200,
+  "src": "src/chemistry_ready_mof_analysis_pipeline_v2_2_claim_ready_sciml_visual_final.py"
+}

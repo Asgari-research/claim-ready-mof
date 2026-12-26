@@ -1,0 +1,8 @@
+resource,trust_regime_row,rows,distinct_ids
+CSD-derived context,uncertain_unobservable,25285,24077
+CoRE MOF 2024,validated_not_observable,28132,24825
+MOSAEC-DB,flagged_or_inconsistent,13555,13327
+MOSAEC-DB,validated_not_observable,184621,78388
+Other/unknown,uncertain_unobservable,5311,4148
+QMOF,uncertain_observable,18670,6847
+QMOF,uncertain_unobservable,1702,280
